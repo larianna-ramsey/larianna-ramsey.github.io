@@ -668,6 +668,14 @@ html.js .steps.in .step:nth-child(4) { transition-delay: 0s, 0s, .45s, .45s; }
 .type-ui b { font-weight: 600; }
 .type-label { margin: 0; font: 400 .64rem var(--f-mono); letter-spacing: .14em; text-transform: uppercase; color: var(--cabernet); }
 .type-card--mark .type-label { color: rgba(255, 255, 255, .88); }
+/* OutBound: the T's black-and-white Helvetica */
+.type-card--ob { background: #0B0B0C; }
+.type-card--ob .type-mark { font: 700 clamp(2.4rem, 5vw, 3.4rem)/1 "Helvetica Neue", Helvetica, Arial, sans-serif; letter-spacing: -.045em; text-shadow: none; }
+.type-card--ob .ob-dot { color: #DA291C; }
+.type-card--ob-ui { background: #fff; }
+.type-card--ob-ui .type-aa { font: 700 3.4rem/1 "Helvetica Neue", Helvetica, Arial, sans-serif; letter-spacing: -.03em; color: #0B0B0C; }
+.type-card--ob-ui .type-ui { font-family: "Helvetica Neue", Helvetica, Arial, sans-serif; color: #0B0B0C; }
+.type-card--ob-ui .type-ui b { font-weight: 700; }
 
 .type-tried { display: grid; grid-template-columns: repeat(auto-fill, minmax(8.2rem, 1fr)); gap: .5rem; margin: 0; padding: 0; list-style: none; }
 .type-tried li { display: flex; flex-direction: column; align-items: center; justify-content: flex-end; gap: .45rem; min-height: 5.4rem; padding: .8rem .5rem .6rem; overflow: hidden; background: var(--paper); border-radius: .7rem; font: 400 var(--fs, 1.5rem)/1.15 var(--ff), var(--f-body); white-space: nowrap; }

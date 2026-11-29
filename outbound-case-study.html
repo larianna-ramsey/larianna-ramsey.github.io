@@ -1,0 +1,319 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>OutBound Case Study | Larianna Ramsey</title>
+  <meta name="description" content="How I created the design system for OutBound, a BostonHacks 2026 app that helps people explore Boston together, and refined its UI and UX.">
+  <link rel="canonical" href="https://larianna-ramsey.github.io/outbound-case-study.html">
+
+  <!-- Link previews (LinkedIn, Handshake, iMessage, Slack, email). Preview images are 1200x630. -->
+  <meta property="og:type" content="article">
+  <meta property="og:site_name" content="Larianna Ramsey">
+  <meta property="og:title" content="OutBound Case Study | Larianna Ramsey">
+  <meta property="og:description" content="How I created the design system for OutBound, a BostonHacks 2026 app that helps people explore Boston together, and refined its UI and UX.">
+  <meta property="og:url" content="https://larianna-ramsey.github.io/outbound-case-study.html">
+  <meta property="og:image" content="https://larianna-ramsey.github.io/images/og-outbound.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="OutBound case study: three screens from the app">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="theme-color" content="#CFDAFF">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="apple-touch-icon.png">
+
+  <!-- Same fonts and stylesheet as the home page -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400..800&family=DM+Mono:wght@400;500&family=Instrument+Serif:ital@0;1&family=Mrs+Saint+Delafield&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="desk.css?v=21">
+</head>
+
+<body class="case-page">
+
+<header class="nav" id="nav">
+  <a class="nav-name" href="index.html" aria-label="Back to home">Larianna Ramsey</a>
+  <nav aria-label="Main">
+    <a href="index.html#work" class="is-active">work</a>
+    <a href="index.html#about">about</a>
+    <a href="index.html#process">process</a>
+    <a href="index.html#contact">contact</a>
+    <a class="nav-pill" href="resume.pdf" target="_blank" rel="noopener">resume &#8599;</a>
+  </nav>
+</header>
+
+<main id="top">
+
+  <!-- ============ HEADER ============ -->
+  <section class="case-hero wrap">
+    <a class="case-back" href="index.html#work">&larr; all work</a>
+    <p class="sec-num">case study &middot; ui/ux design &middot; hackathon</p>
+    <h1 class="sec-title">exploring boston <em>together</em></h1>
+    <p class="case-lede">I created the design system for OutBound, a BostonHacks app that helps people get out of their bubble and explore Boston with others, and refined its UI and UX throughout.</p>
+    <dl class="case-meta">
+      <div><dt>Project</dt><dd>BostonHacks 2026 hackathon, Boundless Boston track (team project)</dd></div>
+      <div><dt>My role</dt><dd>Created the design system; refined the UI and UX across the app</dd></div>
+      <div><dt>Timeline</dt><dd>November 2026, one weekend</dd></div>
+      <div><dt>Built with</dt><dd>React, TypeScript, Node</dd></div>
+    </dl>
+  </section>
+
+  <!-- ============ SCREENS ============ -->
+  <section class="case-screens" aria-label="Screens from the app">
+    <div class="wrap">
+      <p class="sec-num">the app</p>
+      <div class="phones">
+        <div class="phone"><img src="images/outbound-results.jpg" alt="Results screen: &ldquo;Your next stop.&rdquo; A black line splits into two orange branches labeled A and B, above option A, Hei La Moon in Chinatown"></div>
+        <div class="phone"><img src="images/outbound-start.jpg" alt="Start screen: a logo of one white line branching into red, orange, green and blue lines, the OutBound wordmark and the tagline"></div>
+        <div class="phone"><img src="images/outbound-profile.jpg" alt="Profile: stops, average rating and groups, above a T-style map of Boston where explored neighborhoods are filled in"></div>
+      </div>
+      <p class="case-note">Two picks, the start screen, and the &ldquo;Your Boston&rdquo; map, from the working app.</p>
+    </div>
+  </section>
+
+  <!-- ============ BODY ============ -->
+  <div class="wrap case-body">
+
+    <section class="case-sec">
+      <div><span class="st-num">01</span><h2>The problem</h2></div>
+      <div class="case-sec-body">
+        <p>Boston is America&rsquo;s college city, with more than 35 campuses and a quarter-million students, and most of them never leave their bubble. BU students stay on Comm Ave, Harvard students stay in the Square, and people who have lived here their whole lives rarely meet either. On top of that, deciding what to do is its own kind of exhausting.</p>
+        <div class="case-callout"><strong>Question</strong>How do we get Boston&rsquo;s students and locals out of their bubbles, without making them do the work of deciding where to go?</div>
+        <p>Our answer for the hackathon&rsquo;s Boundless Boston track was OutBound, a mobile-first web app that tackles both problems at once: it narrows every decision down to two options, and it matches you with other people headed to the same place.</p>
+      </div>
+    </section>
+
+    <section class="case-sec">
+      <div><span class="st-num">02</span><h2>Who it&rsquo;s for</h2></div>
+      <div class="case-sec-body">
+        <p>The first thing OutBound asks is who you are, because each kind of person needs something a little different from the city.</p>
+        <ul class="case-list">
+          <li><strong>Students</strong> get a nudge toward campus events and free or cheap picks.</li>
+          <li><strong>Locals</strong> are steered away from tourist traps and toward locally owned spots.</li>
+          <li><strong>Visitors</strong> and <strong>people new in town</strong> are pointed toward the Boston classics.</li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="case-sec">
+      <div><span class="st-num">03</span><h2>How it works</h2></div>
+      <div class="case-sec-body">
+        <p>After a quick onboarding, the planner asks four things: where, what (an event, an activity or food), budget, and when. Then it shows just two options, A or B. That&rsquo;s the whole decision. Not feeling either? Tell it one thing, like &ldquo;Japanese&rdquo; or &ldquo;cheaper,&rdquo; and it finds two more.</p>
+        <p>Take a pick and you can be matched with a group of other Bostonians going to the same spot. If you click with them, you can stay together for the rest of the day, and new picks only include places that work for everyone&rsquo;s tastes and budget. Afterward, you rate the stop, share it to the feed, and watch your map of Boston fill in.</p>
+        <figure class="flow">
+          <ol class="flow-trunk">
+            <li class="flow-node">Start &amp; onboarding</li>
+            <li class="flow-node">Four tabs</li>
+          </ol>
+          <ul class="flow-branches">
+            <li class="flow-branch">
+              <p class="flow-sec">Discover</p>
+              <ul class="flow-pages">
+                <li>Where, what, budget, when</li>
+                <li>A or B</li>
+                <li>Your stop and your group</li>
+                <li>Rate it, then &ldquo;Next stop?&rdquo;</li>
+              </ul>
+            </li>
+            <li class="flow-branch">
+              <p class="flow-sec">Feed</p>
+              <ul class="flow-pages">
+                <li>Posts from people you follow</li>
+                <li>Save a spot for later</li>
+              </ul>
+            </li>
+            <li class="flow-branch">
+              <p class="flow-sec">My line</p>
+              <ul class="flow-pages">
+                <li>Past and upcoming stops</li>
+                <li>Calendar view</li>
+              </ul>
+            </li>
+            <li class="flow-branch">
+              <p class="flow-sec">Profile</p>
+              <ul class="flow-pages">
+                <li>Your Boston map</li>
+                <li>Groups and interests</li>
+              </ul>
+            </li>
+          </ul>
+          <figcaption>How the app is organized.</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <section class="case-sec">
+      <div><span class="st-num">04</span><h2>The design system</h2></div>
+      <div class="case-sec-body">
+        <p>I built the visual system around the T. Its signage is black-and-white Helvetica, so OutBound&rsquo;s is too, and the MBTA line colors are the only accents. The rule I designed around: every color means something. Because the colors are always tied to a meaning, you can read a screen at a glance, the same way you can tell which train you need from the color of the sign.</p>
+
+        <h3 class="case-sub">Color</h3>
+        <ul class="palette">
+          <li style="--c:#DA291C"><span class="swatch"></span><b>Red Line &middot; events</b><code>#DA291C</code></li>
+          <li style="--c:#00843D"><span class="swatch"></span><b>Green Line &middot; activities</b><code>#00843D</code></li>
+          <li style="--c:#ED8B00"><span class="swatch"></span><b>Orange Line &middot; food</b><code>#ED8B00</code></li>
+          <li style="--c:#FFC72C"><span class="swatch"></span><b>Bus yellow &middot; tips &amp; ratings</b><code>#FFC72C</code></li>
+          <li style="--c:#003DA5"><span class="swatch"></span><b>Blue Line &middot; groups</b><code>#003DA5</code></li>
+        </ul>
+        <ul class="palette palette--accents">
+          <li style="--c:#0B0B0C"><span class="swatch"></span><b>Ink</b><code>#0B0B0C</code></li>
+          <li style="--c:#FFFFFF"><span class="swatch"></span><b>Paper</b><code>#FFFFFF</code></li>
+          <li style="--c:#F2F2EF"><span class="swatch"></span><b>Fill</b><code>#F2F2EF</code></li>
+          <li style="--c:#72787C"><span class="swatch"></span><b>Muted</b><code>#72787C</code></li>
+          <li style="--c:#7C878E"><span class="swatch"></span><b>Silver Line</b><code>#7C878E</code></li>
+        </ul>
+        <p class="case-sub case-sub--minor">Each group also gets its own line color, and your history is drawn as a line of your own.</p>
+
+        <h3 class="case-sub">Type</h3>
+        <div class="type-pair">
+          <div class="type-card type-card--mark type-card--ob">
+            <span class="type-mark"><span>OutBound<span class="ob-dot">.</span></span></span>
+            <p class="type-label">Wordmark &middot; Helvetica Neue Bold</p>
+          </div>
+          <div class="type-card type-card--ob-ui">
+            <span class="type-aa">Aa</span>
+            <p class="type-ui"><b>Your next stop.</b><br>A or B. That&rsquo;s the whole decision.</p>
+            <p class="type-label">Interface &middot; Helvetica Neue</p>
+          </div>
+        </div>
+
+        <h3 class="case-sub">Signature pieces</h3>
+        <ul class="case-list">
+          <li><strong>The brand mark.</strong> One line comes in from the left to a station, splits in two, and each branch splits again into four T colors, like choosing your own adventure. On the T, &ldquo;outbound&rdquo; means leaving downtown for somewhere new.</li>
+          <li><strong>The route.</strong> The planner is drawn as a line diagram. Each question is a stop, and the line fills in with the color of what you picked as you answer.</li>
+          <li><strong>The fork.</strong> Results open with one track splitting into branches A and B, like the Green Line&rsquo;s branches.</li>
+          <li><strong>The station sign.</strong> Every place gets a black, platform-style sign with the bullets of its nearest T lines.</li>
+          <li><strong>My line.</strong> Your history is drawn as stations on a line, with a pulsing &ldquo;Now&rdquo; marker and your plans continuing past it as a dashed line.</li>
+          <li><strong>Your Boston.</strong> A T-style map of 12 neighborhoods, and another of all 141 subway stops, that light up as you explore.</li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="case-sec">
+      <div><span class="st-num">05</span><h2>Key screens</h2></div>
+      <div class="case-sec-body">
+        <p>The app exists to remove decisions, so the design is minimal on purpose: every screen asks for one thing.</p>
+      </div>
+      <div class="case-wide">
+        <div class="page-notes">
+          <figure class="page-note">
+            <div class="phones"><div class="phone"><img src="images/outbound-discover.jpg" loading="lazy" alt="Where to? The planner as a transit line: neighborhood chips with T line bullets, and the line turning orange as answers are filled in"></div></div>
+            <figcaption>
+              <h3>Where to?</h3>
+              <p class="persona-meta">The route</p>
+              <ul>
+                <li>Four questions, drawn as stops on a line</li>
+                <li>The line fills in as you answer</li>
+                <li>Neighborhood chips show their real T lines</li>
+              </ul>
+            </figcaption>
+          </figure>
+          <figure class="page-note">
+            <div class="phones"><div class="phone"><img src="images/outbound-results.jpg" loading="lazy" alt="Your next stop: a line forking into A and B, and option A with its price, time, walk, hours and why it was picked"></div></div>
+            <figcaption>
+              <h3>A or B</h3>
+              <p class="persona-meta">The fork</p>
+              <ul>
+                <li>Only two options, so the choice is easy</li>
+                <li>Each pick says why it was chosen</li>
+                <li>&ldquo;Neither&rdquo; asks for one thing and finds two more</li>
+              </ul>
+            </figcaption>
+          </figure>
+          <figure class="page-note">
+            <div class="phones"><div class="phone"><img src="images/outbound-plan.jpg" loading="lazy" alt="Now boarding: a black station sign for Hei La Moon with Orange and Red line bullets, a map to the nearest station, and the address, hours and cost"></div></div>
+            <figcaption>
+              <h3>Now boarding</h3>
+              <p class="persona-meta">The station sign</p>
+              <ul>
+                <li>A platform-style sign with the nearest T lines</li>
+                <li>A quiet map with the walk from the station</li>
+                <li>Address, hours, cost, a local tip and your group</li>
+              </ul>
+            </figcaption>
+          </figure>
+          <figure class="page-note">
+            <div class="phones"><div class="phone"><img src="images/outbound-line.jpg" loading="lazy" alt="My line: past stops as red stations on a line with star ratings, a Now marker, and an upcoming stop on a dashed line"></div></div>
+            <figcaption>
+              <h3>My line</h3>
+              <p class="persona-meta">Your history</p>
+              <ul>
+                <li>Every stop you&rsquo;ve taken, as a station</li>
+                <li>&ldquo;Now&rdquo; marks where you are in your day</li>
+                <li>Upcoming plans continue as a dashed line</li>
+              </ul>
+            </figcaption>
+          </figure>
+          <figure class="page-note">
+            <div class="phones"><div class="phone"><img src="images/outbound-profile.jpg" loading="lazy" alt="Profile with the Your Boston map: 12 neighborhoods on T-style lines, with explored neighborhoods filled in"></div></div>
+            <figcaption>
+              <h3>Your Boston</h3>
+              <p class="persona-meta">Neighborhoods</p>
+              <ul>
+                <li>A T-style map of 12 neighborhoods</li>
+                <li>Each one fills in once you explore it</li>
+                <li>A reason to try somewhere new</li>
+              </ul>
+            </figcaption>
+          </figure>
+          <figure class="page-note">
+            <div class="phones"><div class="phone"><img src="images/outbound-tstops.jpg" loading="lazy" alt="Your Boston, T stops view: a schematic map of the subway with visited stops checked off and zoom buttons"></div></div>
+            <figcaption>
+              <h3>T stops</h3>
+              <p class="persona-meta">Boston bingo</p>
+              <ul>
+                <li>All 141 stops on a schematic map</li>
+                <li>Places you visit check off their nearest stop</li>
+                <li>Drag and zoom, with names that appear as you zoom in</li>
+              </ul>
+            </figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <section class="case-sec">
+      <div><span class="st-num">06</span><h2>My role</h2></div>
+      <div class="case-sec-body">
+        <p>I created OutBound&rsquo;s design system: the T-inspired look, the color rules, the type, and the transit pieces that run through every screen. Throughout the weekend, I also made many refinements across the app, mainly to its UI and UX, so the whole experience felt consistent and easy to use.</p>
+      </div>
+    </section>
+
+    <section class="case-sec">
+      <div><span class="st-num">07</span><h2>What&rsquo;s next</h2></div>
+      <div class="case-sec-body">
+        <p>A hackathon weekend goes by quickly. With more time, we&rsquo;d like to test OutBound with real students and locals, add real-time T arrivals to the station sign (&ldquo;Next Orange Line: 4 min&rdquo;), match people learning the same activity by skill level, and turn the phone-first web app into a native app.</p>
+        <p class="case-note" style="text-align: left; margin: 1.4rem 0 0;">OutBound is a student project and is not affiliated with the MBTA. The line colors are a nod to the T.</p>
+      </div>
+    </section>
+
+  </div>
+
+  <!-- ============ END ============ -->
+  <section class="contact case-end">
+    <div class="wrap">
+      <p class="sec-num">next project</p>
+      <h2 class="sec-title">building a professional <em>wardrobe</em></h2>
+      <div class="contact-links" style="margin-top: 2rem;">
+        <a class="pbtn pbtn--light" href="wardrobe-case-study.html">Read case study &rarr;</a>
+        <a class="pbtn pbtn--ghost" href="index.html#work">&larr; All work</a>
+      </div>
+    </div>
+    <footer class="wrap">
+      <div class="footer">
+        <span>Larianna Ramsey</span>
+        <span>Data science &middot; UX &middot; Boston, MA</span>
+        <a href="#top">back to top &uarr;</a>
+      </div>
+    </footer>
+  </section>
+</main>
+
+<dialog id="lightbox" class="lightbox" aria-label="Project images">
+  <button type="button" class="lightbox-close" aria-label="Close">&times;</button>
+  <div class="lightbox-images"></div>
+  <p class="lightbox-caption"></p>
+</dialog>
+<script src="case.js?v=4"></script>
+</body>
+</html>
