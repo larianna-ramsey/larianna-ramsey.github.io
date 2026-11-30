@@ -695,10 +695,11 @@ html.js .steps.in .step:nth-child(4) { transition-delay: 0s, 0s, .45s, .45s; }
 .try-actions { display: flex; flex-wrap: wrap; gap: .6rem; margin-top: 1.6rem; }
 .case-try .pbtn--ghost { color: var(--wine); border-color: rgba(65, 0, 22, .35); }
 .try-note { max-width: 32rem; margin: 1.2rem 0 0; font: 400 .74rem/1.55 var(--f-mono); color: var(--cabernet); }
-.try-phone { width: min(390px, 100%); padding: .55rem; border-radius: 3rem; background: var(--wine); box-shadow: 0 1.6rem 2.6rem -1rem rgba(65, 0, 22, .5); }
-.try-phone iframe { display: block; width: 100%; height: min(780px, 84vh); border: 0; border-radius: 2.5rem; background: #0b0b0c; }
+.try-phone { --s: 1; width: max-content; padding: .55rem; border-radius: calc(2.5rem * var(--s) + .55rem); background: var(--wine); box-shadow: 0 1.6rem 2.6rem -1rem rgba(65, 0, 22, .5); }
+.try-screen { width: calc(390px * var(--s)); height: calc(780px * var(--s)); overflow: hidden; border-radius: calc(2.5rem * var(--s)); background: #0b0b0c; }
+.try-screen iframe { display: block; width: 390px; height: 780px; border: 0; transform: scale(var(--s)); transform-origin: 0 0; }
 @media (max-width: 860px) {
-  .try-grid { grid-template-columns: 1fr; }
+  .try-grid { grid-template-columns: minmax(0, 1fr); }
   .try-phone { justify-self: center; }
 }
 

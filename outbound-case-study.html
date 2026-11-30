@@ -26,7 +26,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400..800&family=DM+Mono:wght@400;500&family=Instrument+Serif:ital@0;1&family=Mrs+Saint+Delafield&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="desk.css?v=22">
+  <link rel="stylesheet" href="desk.css?v=23">
 </head>
 
 <body class="case-page">
@@ -95,8 +95,11 @@
         </div>
         <p class="try-note">The demo runs entirely in your browser, and anything you do stays on your device. Live events are turned off here, so try Food or Activity: event searches will come up empty. The people you meet in groups are simulated locals.</p>
       </div>
-      <div class="try-phone">
-        <iframe id="try-app" src="outbound-demo/" title="OutBound, a working demo of the app" loading="lazy"></iframe>
+      <!-- The app always gets a real phone-sized screen (390 x 780); the whole phone is scaled to fit -->
+      <div class="try-phone" id="try-phone">
+        <div class="try-screen">
+          <iframe id="try-app" src="outbound-demo/" title="OutBound, a working demo of the app" loading="lazy"></iframe>
+        </div>
       </div>
     </div>
   </section>
@@ -346,6 +349,20 @@
 </dialog>
 <script src="case.js?v=4"></script>
 <script>
+  // Scale the phone to fit the space (and the window height) without squeezing the app itself
+  (function () {
+    var phone = document.getElementById('try-phone'), grid = phone.parentElement;
+    function fit() {
+      var twoCols = getComputedStyle(grid).gridTemplateColumns.trim().split(/\s+/).length > 1;
+      var pad = parseFloat(getComputedStyle(phone).paddingLeft) * 2;
+      var room = twoCols ? 390 + pad : grid.clientWidth;
+      var s = Math.min(1, (room - pad) / 390, (window.innerHeight * 0.86 - pad) / 780);
+      phone.style.setProperty('--s', Math.max(0.5, s).toFixed(3));
+    }
+    fit();
+    window.addEventListener('resize', fit);
+  })();
+
   // "Start over": clear the demo's saved data (same site, so we can reach it) and reload it
   document.getElementById('try-reset').addEventListener('click', function () {
     var frame = document.getElementById('try-app');
