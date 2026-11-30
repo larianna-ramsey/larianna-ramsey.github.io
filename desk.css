@@ -683,6 +683,25 @@ html.js .steps.in .step:nth-child(4) { transition-delay: 0s, 0s, .45s, .45s; }
 .type-tried .is-pick { background: #DB5618; color: #fff; }
 .type-tried .is-pick span { color: rgba(255, 255, 255, .88); }
 
+/* ---------- OutBound: the working app, embedded in a phone ---------- */
+.case-try { margin: 1.25rem clamp(.5rem, 1.5vw, 1.25rem) 0; padding: 4.5rem 0; border-radius: 2.4rem; background: var(--paper); }
+.try-grid { display: grid; grid-template-columns: minmax(0, 1fr) auto; align-items: center; gap: 2.5rem clamp(2rem, 6vw, 5rem); }
+.try-title { margin: .6rem 0 0; font: 800 clamp(2.4rem, 5vw, 3.8rem)/.95 var(--f-display); letter-spacing: -.04em; }
+.try-title em { font: italic 400 1.1em/1 var(--f-serif); letter-spacing: 0; color: var(--moss); }
+.try-lede { margin: 1.2rem 0 1.4rem; max-width: 30rem; font: italic 400 1.4rem/1.25 var(--f-serif); }
+.try-list { list-style: none; margin: 0; padding: 0; max-width: 32rem; counter-reset: try; }
+.try-list li { position: relative; padding: .6rem 0 .6rem 2.2rem; border-bottom: 1px dashed rgba(65, 0, 22, .25); font-size: .98rem; line-height: 1.4; counter-increment: try; }
+.try-list li::before { content: counter(try, decimal-leading-zero); position: absolute; left: 0; top: .72rem; font: 400 .7rem var(--f-mono); letter-spacing: .08em; color: var(--cabernet); }
+.try-actions { display: flex; flex-wrap: wrap; gap: .6rem; margin-top: 1.6rem; }
+.case-try .pbtn--ghost { color: var(--wine); border-color: rgba(65, 0, 22, .35); }
+.try-note { max-width: 32rem; margin: 1.2rem 0 0; font: 400 .74rem/1.55 var(--f-mono); color: var(--cabernet); }
+.try-phone { width: min(390px, 100%); padding: .55rem; border-radius: 3rem; background: var(--wine); box-shadow: 0 1.6rem 2.6rem -1rem rgba(65, 0, 22, .5); }
+.try-phone iframe { display: block; width: 100%; height: min(780px, 84vh); border: 0; border-radius: 2.5rem; background: #0b0b0c; }
+@media (max-width: 860px) {
+  .try-grid { grid-template-columns: 1fr; }
+  .try-phone { justify-self: center; }
+}
+
 /* content that runs the full width of a section, under the heading and text */
 .case-wide { grid-column: 1 / -1; min-width: 0; margin-top: .6rem; }
 

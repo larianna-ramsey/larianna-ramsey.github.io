@@ -26,7 +26,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400..800&family=DM+Mono:wght@400;500&family=Instrument+Serif:ital@0;1&family=Mrs+Saint+Delafield&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="desk.css?v=21">
+  <link rel="stylesheet" href="desk.css?v=22">
 </head>
 
 <body class="case-page">
@@ -50,6 +50,7 @@
     <p class="sec-num">case study &middot; ui/ux design &middot; hackathon</p>
     <h1 class="sec-title">exploring boston <em>together</em></h1>
     <p class="case-lede">I created the design system for OutBound, a BostonHacks app that helps people get out of their bubble and explore Boston with others, and refined its UI and UX throughout.</p>
+    <p style="margin: 1.8rem 0 0;"><a class="pbtn pbtn--solid" href="#try">Try the app &darr;</a></p>
     <dl class="case-meta">
       <div><dt>Project</dt><dd>BostonHacks 2026 hackathon, Boundless Boston track (team project)</dd></div>
       <div><dt>My role</dt><dd>Created the design system; refined the UI and UX across the app</dd></div>
@@ -68,6 +69,35 @@
         <div class="phone"><img src="images/outbound-profile.jpg" alt="Profile: stops, average rating and groups, above a T-style map of Boston where explored neighborhoods are filled in"></div>
       </div>
       <p class="case-note">Two picks, the start screen, and the &ldquo;Your Boston&rdquo; map, from the working app.</p>
+    </div>
+  </section>
+
+  <!-- ============ TRY IT ============
+       The working app, running entirely in the visitor's browser (outbound-demo/).
+       Rebuild it with outbound-demo/_build/build.sh. -->
+  <section class="case-try" id="try" aria-labelledby="try-h">
+    <div class="wrap try-grid">
+      <div class="try-text">
+        <p class="sec-num">try it yourself</p>
+        <h2 id="try-h" class="try-title">take it for a <em>ride</em></h2>
+        <p class="try-lede">This is the real app, running right here on the page. Tap around: everything works.</p>
+        <ul class="try-list">
+          <li><b>See a demo account</b> to explore as Alex, with two weeks of stops, a group and a feed. Or <b>try it as a guest</b> to start fresh.</li>
+          <li>On <b>Discover</b>, pick a neighborhood, what you&rsquo;re in the mood for, a budget and a time, then choose A or B.</li>
+          <li>Not feeling either? Tap <b>Neither</b> and tell it what you&rsquo;re craving.</li>
+          <li>Choose <b>Find me a group</b>, take a pick, and open the <b>group chat</b>.</li>
+          <li>Rate the stop, then watch <b>Your Boston</b> fill in on your profile.</li>
+          <li>Can&rsquo;t decide at all? Let it <b>plan a whole day</b>.</li>
+        </ul>
+        <div class="try-actions">
+          <button type="button" class="pbtn pbtn--solid" id="try-reset">Start over</button>
+          <a class="pbtn pbtn--ghost" href="outbound-demo/" target="_blank" rel="noopener">Open full screen &#8599;</a>
+        </div>
+        <p class="try-note">The demo runs entirely in your browser, and anything you do stays on your device. Live events are turned off here, so try Food or Activity: event searches will come up empty. The people you meet in groups are simulated locals.</p>
+      </div>
+      <div class="try-phone">
+        <iframe id="try-app" src="outbound-demo/" title="OutBound, a working demo of the app" loading="lazy"></iframe>
+      </div>
     </div>
   </section>
 
@@ -315,5 +345,16 @@
   <p class="lightbox-caption"></p>
 </dialog>
 <script src="case.js?v=4"></script>
+<script>
+  // "Start over": clear the demo's saved data (same site, so we can reach it) and reload it
+  document.getElementById('try-reset').addEventListener('click', function () {
+    var frame = document.getElementById('try-app');
+    Object.keys(localStorage).forEach(function (k) {
+      if (/^outbound|^bingoMode$/.test(k)) localStorage.removeItem(k);
+    });
+    try { frame.contentWindow.sessionStorage.clear(); } catch (e) {}
+    frame.src = 'outbound-demo/?' + Date.now();
+  });
+</script>
 </body>
 </html>
