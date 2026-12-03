@@ -733,6 +733,29 @@ html.js .steps.in .step:nth-child(4) { transition-delay: 0s, 0s, .45s, .45s; }
 .person li { position: relative; padding: 0 0 .5rem 1rem; font-size: .88rem; line-height: 1.4; }
 .person li::before { content: ""; position: absolute; left: .1rem; top: .5em; width: .4rem; height: .4rem; border-radius: 50%; background: var(--mauve); }
 
+/* five screens in the top band (wardrobe): a little narrower than three */
+.case-screens .phones--five .phone { width: clamp(7.5rem, 15vw, 11.5rem); }
+
+/* usability test tasks: three cards, like the interview cards */
+.tasks { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 1rem; margin: 0; padding: 0; list-style: none; }
+.task { padding: 1.3rem 1.4rem 1.1rem; background: var(--paper); border-radius: 1rem; box-shadow: 0 .9rem 1.6rem -1.1rem rgba(65, 0, 22, .4); }
+.task h3 { margin: 0 0 .7rem; font: italic 400 1.7rem/1.05 var(--f-serif); }
+.task p { font-size: .9rem; line-height: 1.45; }
+.task .task-goal { margin: .9rem 0 0; padding-top: .8rem; border-top: 1px dashed rgba(65, 0, 22, .25); }
+.task .task-goal b { display: block; margin-bottom: .2rem; font: 400 .64rem var(--f-mono); letter-spacing: .16em; text-transform: uppercase; color: var(--moss); }
+
+/* before and after: two screens side by side, with notes */
+.ba-list { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 2.4rem 1.8rem; }
+.ba { margin: 0; }
+.ba-pair { display: grid; grid-template-columns: 1fr 1fr; gap: .8rem; }
+.ba-label { margin: 0 0 .6rem; font: 400 .64rem var(--f-mono); letter-spacing: .16em; text-transform: uppercase; color: var(--cabernet); opacity: .7; }
+.ba-label.is-after { color: var(--moss); opacity: 1; }
+.ba .phones { justify-content: flex-start; }
+.ba .phones .phone { height: auto; width: 100%; rotate: none; translate: none; scale: none; }
+.ba figcaption { margin-top: 1.2rem; }
+.ba h3 { margin: 0 0 .5rem; font: italic 400 1.7rem/1.05 var(--f-serif); }
+.ba figcaption p { margin: 0; font-size: .9rem; line-height: 1.45; }
+
 /* ---------- a full persona: bio, personality scales and six groups ---------- */
 .persona-top { display: grid; grid-template-columns: minmax(0, 1.3fr) minmax(0, 1fr); gap: 1.4rem 3rem; margin-bottom: 1.6rem; }
 .persona-bio { margin: 0 0 1.1rem; font-size: 1rem; line-height: 1.55; }
@@ -828,6 +851,8 @@ html.js .steps.in .step:nth-child(4) { transition-delay: 0s, 0s, .45s, .45s; }
 
 @media (max-width: 900px) {
   .people { grid-template-columns: 1fr; }
+  .tasks { grid-template-columns: 1fr; }
+  .ba-list { grid-template-columns: repeat(2, minmax(0, 1fr)); }
   .page-notes { grid-template-columns: 1fr; gap: 1.8rem; }
   .page-note { display: grid; grid-template-columns: minmax(0, 9rem) minmax(0, 1fr); gap: 1.3rem; align-items: start; }
   .page-note .phones .phone { width: 100%; }
@@ -848,6 +873,8 @@ html.js .steps.in .step:nth-child(4) { transition-delay: 0s, 0s, .45s, .45s; }
   .case-screens .phones, .case-screens .sketches--strip { justify-content: flex-start; overflow-x: auto; padding-left: var(--pad); padding-right: var(--pad); }
 }
 @media (max-width: 560px) {
+  .ba-list { grid-template-columns: 1fr; }
+  .ba-pair { max-width: 22rem; }
   .sketches--grid { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1.6rem 1rem; }
 }
 @media (max-width: 520px) {
