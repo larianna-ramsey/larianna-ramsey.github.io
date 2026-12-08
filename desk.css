@@ -747,8 +747,8 @@ html.js .steps.in .step:nth-child(4) { transition-delay: 0s, 0s, .45s, .45s; }
 /* design decisions: a screen with a short heading and a sentence or two of why */
 .page-notes--decisions figcaption p { margin: .5rem 0 0; font-size: .92rem; line-height: 1.5; }
 .page-notes--decisions h3 { font-size: 1.6rem; }
-/* three sketches in a row */
-.sketches--three { grid-template-columns: repeat(3, minmax(0, 1fr)); max-width: 40rem; }
+/* six sketches in one row (3 and then 2 a row on smaller screens, from the media rules below) */
+.sketches--six { grid-template-columns: repeat(6, minmax(0, 1fr)); gap: 2rem 1.1rem; }
 
 /* version timeline: a version number beside a short note */
 .versions { list-style: none; margin: 1.4rem 0 0; padding: 0; }
