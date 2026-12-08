@@ -769,6 +769,8 @@ html.js .steps.in .step:nth-child(4) { transition-delay: 0s, 0s, .45s, .45s; }
 .ba figcaption { margin-top: 1.2rem; }
 .ba h3 { margin: 0 0 .5rem; font: italic 400 1.7rem/1.05 var(--f-serif); }
 .ba figcaption p { margin: 0; font-size: .9rem; line-height: 1.45; }
+/* one before/after pair inside a section's text column */
+.ba--solo { max-width: 26rem; margin: 2rem 0 2.2rem; }
 
 /* ---------- a full persona: bio, personality scales and six groups ---------- */
 .persona-top { display: grid; grid-template-columns: minmax(0, 1.3fr) minmax(0, 1fr); gap: 1.4rem 3rem; margin-bottom: 1.6rem; }
