@@ -28,7 +28,7 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400..800&family=DM+Mono:wght@400;500&family=Instrument+Serif:ital@0;1&family=Mrs+Saint+Delafield&display=swap" rel="stylesheet">
 
-  <link rel="stylesheet" href="desk.css?v=25">
+  <link rel="stylesheet" href="desk.css?v=26">
   <script>document.documentElement.classList.add('js');</script>
 </head>
 
@@ -203,7 +203,9 @@
           <div class="f-front" aria-hidden="true"><span class="ff-num">02</span></div>
         </article>
 
-        <!-- PROJECT 3 -->
+        <!-- PROJECT 3: Community app (Campfire). Hidden from the work section for now.
+             To show it again, remove this comment wrapper and renumber the folders after it
+             (--i, t-num, ff-num and the p# ids) so they run in order.
         <article class="folder" data-tags="ux" style="--i:2; --sticker:var(--c-ux)">
           <button type="button" class="f-tab" aria-controls="p3" aria-pressed="false"><span class="t-num">03</span><span class="t-name">Community app</span></button>
           <div class="f-back" aria-hidden="true"></div>
@@ -211,7 +213,7 @@
             <div class="sheet">
               <div class="media">
                 <div class="phones">
-                  <!-- The three Campfire profile pages I designed and prototyped -->
+                  (note: The three Campfire profile pages I designed and prototyped)
                   <div class="phone"><img loading="lazy" decoding="async" src="images/campfire-profile-student.jpg" alt="Campfire profile for another student: her photo, message and calendar buttons, major, graduation year and clubs with roles"></div>
                   <div class="phone"><img loading="lazy" decoding="async" src="images/campfire-profile.jpg" alt="Campfire profile for the signed-in student: photo, contact details, major, graduation year and clubs with roles"></div>
                   <div class="phone"><img loading="lazy" decoding="async" src="images/campfire-profile-club.jpg" alt="Campfire club profile: a short description, the weekly meeting time and room, and the e-board"></div>
@@ -241,12 +243,13 @@
           </div>
           <div class="f-front" aria-hidden="true"><span class="ff-num">03</span></div>
         </article>
+        -->
 
-        <!-- PROJECT 4 -->
-        <article class="folder" data-project="astro" data-tags="design" style="--i:3; --sticker:var(--c-design)">
-          <button type="button" class="f-tab f-tab--dark" aria-controls="p4" aria-pressed="false"><span class="t-num">04</span><span class="t-name">Astro socials</span></button>
+        <!-- PROJECT 3 -->
+        <article class="folder" data-project="astro" data-tags="design" style="--i:2; --sticker:var(--c-design)">
+          <button type="button" class="f-tab f-tab--dark" aria-controls="p3" aria-pressed="false"><span class="t-num">03</span><span class="t-name">Astro socials</span></button>
           <div class="f-back" aria-hidden="true"></div>
-          <div class="f-paper" id="p4">
+          <div class="f-paper" id="p3">
             <div class="sheet">
               <div class="media">
                 <div class="car">
@@ -286,14 +289,14 @@
               </div>
             </div>
           </div>
-          <div class="f-front" aria-hidden="true"><span class="ff-num">04</span></div>
+          <div class="f-front" aria-hidden="true"><span class="ff-num">03</span></div>
         </article>
 
-        <!-- PROJECT 5 -->
-        <article class="folder" data-project="mhon" data-tags="design" style="--i:4; --sticker:var(--c-design)">
-          <button type="button" class="f-tab f-tab--dark" aria-controls="p5" aria-pressed="false"><span class="t-num">05</span><span class="t-name">Infographics</span></button>
+        <!-- PROJECT 4 -->
+        <article class="folder" data-project="mhon" data-tags="design" style="--i:3; --sticker:var(--c-design)">
+          <button type="button" class="f-tab f-tab--dark" aria-controls="p4" aria-pressed="false"><span class="t-num">04</span><span class="t-name">Infographics</span></button>
           <div class="f-back" aria-hidden="true"></div>
-          <div class="f-paper" id="p5">
+          <div class="f-paper" id="p4">
             <div class="sheet">
               <div class="media">
                 <div class="car">
@@ -330,14 +333,14 @@
               </div>
             </div>
           </div>
-          <div class="f-front" aria-hidden="true"><span class="ff-num">05</span></div>
+          <div class="f-front" aria-hidden="true"><span class="ff-num">04</span></div>
         </article>
 
-        <!-- PROJECT 6 (no pictures: shows the result as a big quote) -->
-        <article class="folder" data-tags="data" style="--i:5; --sticker:var(--c-data)">
-          <button type="button" class="f-tab" aria-controls="p6" aria-pressed="false"><span class="t-num">06</span><span class="t-name">Mental health</span></button>
+        <!-- PROJECT 5 (no pictures: shows the result as a big quote) -->
+        <article class="folder" data-tags="data" style="--i:4; --sticker:var(--c-data)">
+          <button type="button" class="f-tab" aria-controls="p5" aria-pressed="false"><span class="t-num">05</span><span class="t-name">Mental health</span></button>
           <div class="f-back" aria-hidden="true"></div>
-          <div class="f-paper" id="p6">
+          <div class="f-paper" id="p5">
             <div class="sheet">
               <div class="media">
                 <blockquote class="quote">
@@ -366,17 +369,17 @@
               </div>
             </div>
           </div>
-          <div class="f-front" aria-hidden="true"><span class="ff-num">06</span></div>
+          <div class="f-front" aria-hidden="true"><span class="ff-num">05</span></div>
         </article>
 
-        <!-- PROJECT 7 (no pictures yet: shows key numbers instead.
+        <!-- PROJECT 6 (no pictures yet: shows key numbers instead.
              To add a picture, such as a network graph, replace the whole <blockquote> with:
              <div class="car"><img loading="lazy" decoding="async" src="images/shield-network.jpg" alt="describe it"></div> ) -->
         <!--
-        <article class="folder" data-tags="data" style="--i:6; --sticker:var(--c-data)">
-          <button type="button" class="f-tab" aria-controls="p7" aria-pressed="false"><span class="t-num">07</span><span class="t-name">NASA research</span></button>
+        <article class="folder" data-tags="data" style="--i:5; --sticker:var(--c-data)">
+          <button type="button" class="f-tab" aria-controls="p6" aria-pressed="false"><span class="t-num">06</span><span class="t-name">NASA research</span></button>
           <div class="f-back" aria-hidden="true"></div>
-          <div class="f-paper" id="p7">
+          <div class="f-paper" id="p6">
             <div class="sheet">
               <div class="media">
                 <blockquote class="quote quote--stats">
@@ -403,16 +406,16 @@
               </div>
             </div>
           </div>
-          <div class="f-front" aria-hidden="true"><span class="ff-num">07</span></div>
+          <div class="f-front" aria-hidden="true"><span class="ff-num">06</span></div>
         </article>
         -->
 
-        <!-- PROJECT 8 (no pictures yet: shows key numbers instead; swap in a <div class="car"> like above to add some) -->
+        <!-- PROJECT 7 (no pictures yet: shows key numbers instead; swap in a <div class="car"> like above to add some) -->
         <!--
-          <article class="folder" data-tags="data" style="--i:7; --sticker:var(--c-data)">
-          <button type="button" class="f-tab" aria-controls="p8" aria-pressed="false"><span class="t-num">08</span><span class="t-name">Telescope</span></button>
+          <article class="folder" data-tags="data" style="--i:6; --sticker:var(--c-data)">
+          <button type="button" class="f-tab" aria-controls="p7" aria-pressed="false"><span class="t-num">07</span><span class="t-name">Telescope</span></button>
           <div class="f-back" aria-hidden="true"></div>
-          <div class="f-paper" id="p8">
+          <div class="f-paper" id="p7">
             <div class="sheet">
               <div class="media">
                 <blockquote class="quote quote--stats">
@@ -439,7 +442,7 @@
               </div>
             </div>
           </div>
-          <div class="f-front" aria-hidden="true"><span class="ff-num">08</span></div>
+          <div class="f-front" aria-hidden="true"><span class="ff-num">07</span></div>
         </article>
         -->
 
