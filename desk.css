@@ -337,7 +337,7 @@ html:not(.js) .car img:first-child { opacity: 1; }
 .facts dt:first-child { margin-top: .5rem; }
 .facts dt { font: 400 .64rem var(--f-mono); letter-spacing: .14em; text-transform: uppercase; color: var(--cabernet); margin-top: .6rem; }
 .facts dd { margin: .1rem 0 0; }
-.links { margin: auto 0 0; padding-top: 1rem; }
+.links { margin: -.2rem 0 1.1rem; }
 
 .pbtn { display: inline-flex; align-items: center; gap: .35rem; padding: .6rem 1.15rem; font: 400 .82rem var(--f-mono); text-decoration: none; border-radius: 99em; border: 1px solid var(--wine); background: transparent; color: var(--wine); transition: transform .25s var(--spring), background .2s, color .2s, border-color .2s; }
 .pbtn:hover { transform: translateY(-.15rem) rotate(-1.5deg); }
