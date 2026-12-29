@@ -336,11 +336,49 @@
           <div class="f-front" aria-hidden="true"><span class="ff-num">04</span></div>
         </article>
 
-        <!-- PROJECT 5 (no pictures: shows the result as a big quote) -->
-        <article class="folder" data-tags="data" style="--i:4; --sticker:var(--c-data)">
-          <button type="button" class="f-tab" aria-controls="p5" aria-pressed="false"><span class="t-num">05</span><span class="t-name">Mental health</span></button>
+        <!-- PROJECT 5: Clear skies (stargazing forecast) -->
+        <article class="folder" data-project="stars" data-tags="data" style="--i:4; --sticker:var(--c-data)">
+          <button type="button" class="f-tab" aria-controls="p5" aria-pressed="false"><span class="t-num">05</span><span class="t-name">Clear skies</span></button>
           <div class="f-back" aria-hidden="true"></div>
           <div class="f-paper" id="p5">
+            <div class="sheet">
+              <div class="media">
+                <div class="car">
+                  <img loading="lazy" decoding="async" src="images/clear-skies-chart.png" alt="Line chart with stars as points: a clear-sky forecast comes true 72% of the time one day ahead, 66% at three days, 56% at six days and 43% at seven days, compared with 32% on any night">
+                </div>
+              </div>
+              <div class="info">
+                <ul class="tags"><li class="tag tag--data">Data</li></ul>
+                <h3>Will We See Stars Wednesday?</h3>
+                <p class="context">Personal project &middot; December 2026</p>
+                <p class="links"><a class="pbtn pbtn--solid" href="clear-skies-case-study.html">Read case study &rarr;</a></p>
+                <!-- Add back inside the links above once the code repo is public:
+                <a class="pbtn" href="https://github.com/larianna-ramsey/clear-skies-boston" target="_blank" rel="noopener">See the code &#8599;</a> -->
+                <p class="blurb">Stargazing nights get announced days before anyone knows if the sky will be clear. I compared 1,062 nights of Boston forecasts with what the sky actually did, to find out how far ahead you can trust one.</p>
+                <p class="result"><strong>Result</strong>Three days ahead is the time to decide. A &ldquo;clear&rdquo; forecast comes true 66% of the time at three days, but only 56% at six.</p>
+                <p class="tools">Python &middot; pandas &middot; SQL &middot; scikit-learn &middot; logistic regression &middot; Matplotlib &middot; Claude</p>
+                <details class="more">
+                  <summary>More details</summary>
+                  <dl class="facts">
+                    <dt>Question</dt>
+                    <dd>How many days ahead can you trust a clear-sky forecast in Boston?</dd>
+                    <dt>What I did</dt>
+                    <dd>I collected past forecasts and hourly sky reports from Logan Airport, matched them night by night in SQL, and scored the forecasts from one to seven days ahead.</dd>
+                    <dt>The model</dt>
+                    <dd>A logistic regression that gives the chance of a clear night, trained on 2024 and 2025 and tested on 355 nights from 2026. Three days ahead, it had 35% less error than always guessing the usual chance.</dd>
+                  </dl>
+                </details>
+              </div>
+            </div>
+          </div>
+          <div class="f-front" aria-hidden="true"><span class="ff-num">05</span></div>
+        </article>
+
+        <!-- PROJECT 6 (no pictures: shows the result as a big quote) -->
+        <article class="folder" data-tags="data" style="--i:5; --sticker:var(--c-data)">
+          <button type="button" class="f-tab" aria-controls="p6" aria-pressed="false"><span class="t-num">06</span><span class="t-name">Mental health</span></button>
+          <div class="f-back" aria-hidden="true"></div>
+          <div class="f-paper" id="p6">
             <div class="sheet">
               <div class="media">
                 <blockquote class="quote">
@@ -369,17 +407,17 @@
               </div>
             </div>
           </div>
-          <div class="f-front" aria-hidden="true"><span class="ff-num">05</span></div>
+          <div class="f-front" aria-hidden="true"><span class="ff-num">06</span></div>
         </article>
 
-        <!-- PROJECT 6 (no pictures yet: shows key numbers instead.
+        <!-- PROJECT 7 (no pictures yet: shows key numbers instead.
              To add a picture, such as a network graph, replace the whole <blockquote> with:
              <div class="car"><img loading="lazy" decoding="async" src="images/shield-network.jpg" alt="describe it"></div> ) -->
         <!--
-        <article class="folder" data-tags="data" style="--i:5; --sticker:var(--c-data)">
-          <button type="button" class="f-tab" aria-controls="p6" aria-pressed="false"><span class="t-num">06</span><span class="t-name">NASA research</span></button>
+        <article class="folder" data-tags="data" style="--i:6; --sticker:var(--c-data)">
+          <button type="button" class="f-tab" aria-controls="p7" aria-pressed="false"><span class="t-num">07</span><span class="t-name">NASA research</span></button>
           <div class="f-back" aria-hidden="true"></div>
-          <div class="f-paper" id="p6">
+          <div class="f-paper" id="p7">
             <div class="sheet">
               <div class="media">
                 <blockquote class="quote quote--stats">
@@ -406,16 +444,16 @@
               </div>
             </div>
           </div>
-          <div class="f-front" aria-hidden="true"><span class="ff-num">06</span></div>
+          <div class="f-front" aria-hidden="true"><span class="ff-num">07</span></div>
         </article>
         -->
 
-        <!-- PROJECT 7 (no pictures yet: shows key numbers instead; swap in a <div class="car"> like above to add some) -->
+        <!-- PROJECT 8 (no pictures yet: shows key numbers instead; swap in a <div class="car"> like above to add some) -->
         <!--
-          <article class="folder" data-tags="data" style="--i:6; --sticker:var(--c-data)">
-          <button type="button" class="f-tab" aria-controls="p7" aria-pressed="false"><span class="t-num">07</span><span class="t-name">Telescope</span></button>
+          <article class="folder" data-tags="data" style="--i:7; --sticker:var(--c-data)">
+          <button type="button" class="f-tab" aria-controls="p8" aria-pressed="false"><span class="t-num">08</span><span class="t-name">Telescope</span></button>
           <div class="f-back" aria-hidden="true"></div>
-          <div class="f-paper" id="p7">
+          <div class="f-paper" id="p8">
             <div class="sheet">
               <div class="media">
                 <blockquote class="quote quote--stats">
@@ -442,7 +480,7 @@
               </div>
             </div>
           </div>
-          <div class="f-front" aria-hidden="true"><span class="ff-num">07</span></div>
+          <div class="f-front" aria-hidden="true"><span class="ff-num">08</span></div>
         </article>
         -->
 
