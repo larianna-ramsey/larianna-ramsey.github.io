@@ -1,0 +1,235 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>KiP Case Study | Larianna Ramsey</title>
+  <meta name="description" content="KiP is a news app prototype that marks how well each claim in a story is supported, then helps readers act on it. In progress.">
+  <link rel="canonical" href="https://larianna-ramsey.github.io/kip-case-study.html">
+
+  <!-- Link previews (LinkedIn, Handshake, iMessage, Slack, email). Preview images are 1200x630. -->
+  <meta property="og:type" content="article">
+  <meta property="og:site_name" content="Larianna Ramsey">
+  <meta property="og:title" content="KiP Case Study | Larianna Ramsey">
+  <meta property="og:description" content="KiP is a news app prototype that marks how well each claim in a story is supported, then helps readers act on it. In progress.">
+  <meta property="og:url" content="https://larianna-ramsey.github.io/kip-case-study.html">
+  <meta property="og:image" content="https://larianna-ramsey.github.io/images/og-kip.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="KiP case study: three screens from the app">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="theme-color" content="#CFDAFF">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="apple-touch-icon.png">
+
+  <!-- Same fonts and stylesheet as the home page -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400..800&family=DM+Mono:wght@400;500&family=Instrument+Serif:ital@0;1&family=Mrs+Saint+Delafield&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="desk.css?v=29">
+  <style>
+    /* Only used on this page: the key to KiP's three marks, in the app's own colors */
+    .marks { margin: 1.4rem 0 1rem; }
+    .marks > div { display: grid; grid-template-columns: 8.5rem minmax(0, 1fr) auto; gap: .3rem 1.4rem; align-items: baseline; padding: .95rem 0; border-top: 1px solid rgba(65, 0, 22, .18); }
+    .marks > div:last-child { border-bottom: 1px solid rgba(65, 0, 22, .18); }
+    .marks dt { margin: 0; }
+    .marks dd { margin: 0; }
+    .marks .n { font: 700 1.5rem/1 var(--f-display); text-align: right; }
+    .marks .n small { display: block; margin-top: .25rem; font: 400 .7rem var(--f-mono); color: var(--cabernet); }
+    .mk { padding: .1rem .3rem; color: #101C43; font-weight: 700; }
+    .mk--ok { background: #BBD9F4; }
+    .mk--one { background: #E7EAF1; border-bottom: 2px dotted #101C43; }
+    .mk--open { border-bottom: 2px dashed #B3261E; }
+    .case-sec-body > .fine { margin: 0 0 1rem; font: 400 .74rem/1.55 var(--f-mono); color: var(--cabernet); }
+    .case-hero .tags { margin: 1.4rem 0 0; }
+    @media (max-width: 560px) {
+      .marks > div { grid-template-columns: minmax(0, 1fr) auto; }
+      .marks dd:not(.n) { grid-column: 1 / -1; grid-row: 2; }
+    }
+  </style>
+</head>
+
+<body class="case-page">
+
+<header class="nav" id="nav">
+  <a class="nav-name" href="index.html" aria-label="Back to home">Larianna Ramsey</a>
+  <nav aria-label="Main">
+    <a href="index.html#work" class="is-active">work</a>
+    <a href="index.html#about">about</a>
+    <a href="index.html#process">process</a>
+    <a href="index.html#contact">contact</a>
+    <a class="nav-pill" href="Larianna%20Ramsey's%20Resume.pdf" target="_blank" rel="noopener">resume &#8599;</a>
+  </nav>
+</header>
+
+<main id="top">
+
+  <!-- ============ HEADER ============ -->
+  <section class="case-hero wrap">
+    <a class="case-back" href="index.html#work">&larr; all work</a>
+    <p class="sec-num">case study &middot; ui/ux design</p>
+    <h1 class="sec-title">news that shows its <em>sources</em></h1>
+    <ul class="tags"><li class="tag tag--ux">UX</li><li class="tag tag--wip">In progress</li></ul>
+    <p class="case-lede"><b>KiP</b>, short for &ldquo;knowledge is power,&rdquo; is a news app that marks how well each claim in a story is supported, then helps readers act on what they read.</p>
+    <!-- When the current version is on Netlify, add a button here:
+    <p style="margin: 1.8rem 0 0;"><a class="pbtn pbtn--solid" href="NETLIFY ADDRESS" target="_blank" rel="noopener">Try the prototype &#8599;</a></p> -->
+    <dl class="case-meta">
+      <div><dt>Project</dt><dd>Personal project</dd></div>
+      <div><dt>My role</dt><dd>Solo: concept, design system, sourcing rules and story approval</dd></div>
+      <div><dt>Timeline</dt><dd>December 2026 to now</dd></div>
+      <div><dt>Tools</dt><dd>HTML / CSS, JavaScript, Python, Claude, Claude Code</dd></div>
+    </dl>
+  </section>
+
+  <!-- ============ SCREENS ============
+       Screens from the working prototype, December 29, 2026 -->
+  <section class="case-screens" aria-label="Screens from the app">
+    <div class="wrap">
+      <p class="sec-num">the app so far</p>
+      <div class="phones phones--five">
+        <div class="phone"><img src="images/kip-welcome.jpg" alt="Start screen: News that shows how it was checked, because Knowledge is Power, above a sample sentence marked as confirmed by two independent sources"></div>
+        <div class="phone"><img src="images/kip-article.jpg" alt="A story about a tribe getting back land along the Elwha River, labeled as written by AI and approved by a person, with a summary of how many claims are confirmed"></div>
+        <div class="phone"><img src="images/kip-marks.jpg" alt="Story text with the marks in place: one sentence highlighted blue for two or more sources, and another with a dotted underline for one source"></div>
+        <div class="phone"><img src="images/kip-source.jpg" alt="Source sheet for one claim, marked One source: this is the government&rsquo;s own count, every newsroom uses it, so it counts as one source"></div>
+        <div class="phone"><img src="images/kip-act.jpg" alt="Take action: a link to find a food bank nearby and a guide to reapplying for food assistance, each with how long it takes"></div>
+      </div>
+      <p class="case-note">Start, open a story, read the marks, check a source, take action. Screens from the working prototype.</p>
+    </div>
+  </section>
+
+  <!-- ============ BODY ============ -->
+  <div class="wrap case-body">
+
+    <section class="case-sec">
+      <div><span class="st-num">01</span><h2>The problem</h2></div>
+      <div class="case-sec-body">
+        <p>A news story can mix facts that several people saw for themselves with facts that all come from one press release, and on the page they look the same. Reading more articles doesn&rsquo;t always help, because five outlets can repeat the same source.</p>
+        <div class="case-callout"><strong>Question</strong>How can a news app show readers how well each fact is supported, without making them do the research themselves?</div>
+      </div>
+    </section>
+
+    <section class="case-sec">
+      <div><span class="st-num">02</span><h2>How it works</h2></div>
+      <div class="case-sec-body">
+        <p>Every main claim in a story gets one of three marks. Tap a marked sentence to see its sources and why it got that mark.</p>
+        <!-- Counts are from docs/app.js in the kip-news-app folder: 83 approved stories on December 29, 2026 -->
+        <dl class="marks">
+          <div><dt><span class="mk mk--ok">2+ sources</span></dt><dd>At least two sources got the fact on their own, such as two witnesses or both sides of a court case.</dd><dd class="n">212<small>claims</small></dd></div>
+          <div><dt><span class="mk mk--one">1 source</span></dt><dd>It all traces back to one place, no matter how many outlets repeated it.</dd><dd class="n">96<small>claims</small></dd></div>
+          <div><dt><span class="mk mk--open">Not confirmed</span></dt><dd>The sources disagree, or none of them settles it.</dd><dd class="n">12<small>claims</small></dd></div>
+        </dl>
+        <p class="fine">All 320 claims in the 83 stories in the prototype on December 29, 2026.</p>
+        <p>A story only appears when more than half of its claims are confirmed. The weaker claims stay in and stay marked, instead of being quietly cut or reworded.</p>
+      </div>
+    </section>
+
+    <section class="case-sec">
+      <div><span class="st-num">03</span><h2>What AI does, and what I decide</h2></div>
+      <div class="case-sec-body">
+        <p>KiP is my idea and my design system. AI finds the articles, compares the sources and writes each story, and I decide how all of it is used:</p>
+        <ul class="case-list">
+          <li><b>What counts as confirmed.</b> Two outlets repeating the same press release, report or dataset count as one source.</li>
+          <li><b>What comes first.</b> Stories that affect the most people, or that people are talking about most. Being talked about never counts as proof.</li>
+          <li><b>Where it looks first.</b> A list of newsrooms I approved, leaving out any owned by billionaires.</li>
+          <li><b>What gets published.</b> A story stays a draft until I approve it. If its text, sources or photo change, it goes back to being a draft.</li>
+        </ul>
+        <p>A script checks every story against these rules before each update.</p>
+      </div>
+    </section>
+
+    <section class="case-sec">
+      <div><span class="st-num">04</span><h2>Design decisions</h2></div>
+      <div class="case-sec-body">
+        <p>The goal was to put the checking where people are already reading, and keep it simple enough to understand at a glance.</p>
+      </div>
+      <div class="case-wide">
+        <div class="page-notes page-notes--decisions">
+          <figure class="page-note">
+            <div class="phones"><div class="phone"><img src="images/kip-marks.jpg" loading="lazy" alt="Story text with the marks in place: one sentence highlighted blue for two or more sources, and another with a dotted underline for one source"></div></div>
+            <figcaption>
+              <h3>Marks inside the sentence</h3>
+              <p>The marks sit on the words they describe instead of in a list at the end. Each one has its own line style as well as its own color, so telling them apart doesn&rsquo;t depend on color alone.</p>
+            </figcaption>
+          </figure>
+          <figure class="page-note">
+            <div class="phones"><div class="phone"><img src="images/kip-source.jpg" loading="lazy" alt="Source sheet for one claim, marked One source: this is the government&rsquo;s own count, every newsroom uses it, so it counts as one source"></div></div>
+            <figcaption>
+              <h3>One fact, one source</h3>
+              <p>Tapping a claim explains its mark in plain words. Here, several outlets reported the number, but they all used the government&rsquo;s own count, so it counts as one source.</p>
+            </figcaption>
+          </figure>
+          <figure class="page-note">
+            <div class="phones"><div class="phone"><img src="images/kip-unknown.jpg" loading="lazy" alt="How we know this: a list of claims with their marks, one of them not confirmed, above a section called What we still don&rsquo;t know"></div></div>
+            <figcaption>
+              <h3>Saying what isn&rsquo;t known</h3>
+              <p>Each story has a page that lists every claim with its mark, then the questions nobody has answered yet.</p>
+            </figcaption>
+          </figure>
+          <figure class="page-note">
+            <div class="phones"><div class="phone"><img src="images/kip-leave-out.jpg" loading="lazy" alt="Setup, step 3 of 3: Anything you&rsquo;d rather not see? Choices are sexual violence, police violence, racism, homophobia and transphobia, and death"></div></div>
+            <figcaption>
+              <h3>Choosing what to skip</h3>
+              <p>News can be hard to read. During setup, readers can leave out stories about things like sexual violence or racism, and change their mind at any time.</p>
+            </figcaption>
+          </figure>
+          <figure class="page-note">
+            <div class="phones"><div class="phone"><img src="images/kip-act.jpg" loading="lazy" alt="Take action: a link to find a food bank nearby and a guide to reapplying for food assistance, each with how long it takes"></div></div>
+            <figcaption>
+              <h3>From reading to doing</h3>
+              <p>Every story ends with something to do about it, such as finding a food bank or a guide to reapplying for help, with how long it takes.</p>
+            </figcaption>
+          </figure>
+          <figure class="page-note">
+            <div class="phones"><div class="phone"><img src="images/kip-about.jpg" loading="lazy" alt="About KiP: AI writes KiP, and a person approves it, with sections on who writes the stories and how a story is checked"></div></div>
+            <figcaption>
+              <h3>Open about using AI</h3>
+              <p>Each story says that AI wrote it and when a person approved it. A page in the app explains how stories are checked and what can go wrong.</p>
+            </figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <section class="case-sec">
+      <div><span class="st-num">05</span><h2>What&rsquo;s next</h2></div>
+      <div class="case-sec-body">
+        <p>KiP is a working prototype, but I haven&rsquo;t tested it with readers yet, so I don&rsquo;t know if the marks make sense to someone seeing them for the first time.</p>
+        <ul class="case-list">
+          <li><b>Test the marks.</b> Give three to five people a story, ask which claim is the least certain, and see whether they can tell.</li>
+          <li><b>Check what &ldquo;1 source&rdquo; means to people.</b> It should read as &ldquo;less certain,&rdquo; not &ldquo;wrong.&rdquo;</li>
+          <li><b>Redesign from what I learn,</b> then put the updated version online.</li>
+        </ul>
+        <p class="fine">Elwha River photo in the screens: <a href="https://commons.wikimedia.org/wiki/File:Elwha_River_2022.jpg" target="_blank" rel="noopener">Sea Cow</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener">CC BY-SA 4.0</a>.</p>
+      </div>
+    </section>
+
+  </div>
+
+  <!-- ============ END ============ -->
+  <section class="contact case-end">
+    <div class="wrap">
+      <p class="sec-num">next project</p>
+      <h2 class="sec-title">exploring boston <em>together</em></h2>
+      <div class="contact-links" style="margin-top: 2rem;">
+        <a class="pbtn pbtn--light" href="outbound-case-study.html">Read case study &rarr;</a>
+        <a class="pbtn pbtn--ghost" href="index.html#work">&larr; All work</a>
+      </div>
+    </div>
+    <footer class="wrap">
+      <div class="footer">
+        <span>Larianna Ramsey</span>
+        <span>Data science &middot; UX &middot; Boston, MA</span>
+        <a href="#top">back to top &uarr;</a>
+      </div>
+    </footer>
+  </section>
+</main>
+
+<dialog id="lightbox" class="lightbox" aria-label="Project images">
+  <button type="button" class="lightbox-close" aria-label="Close">&times;</button>
+  <div class="lightbox-images"></div>
+  <p class="lightbox-caption"></p>
+</dialog>
+<script src="case.js?v=4"></script>
+</body>
+</html>

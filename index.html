@@ -123,7 +123,7 @@
         <p class="sec-note">Click a tab to pull a folder to the front.</p>
       </div>
 
-      <div class="drawer" id="drawer" style="--n:7">
+      <div class="drawer" id="drawer" style="--n:6">
 
         <!-- PROJECT 1: Wardrobe app -->
         <article class="folder" data-tags="ux" style="--i:0; --sticker:var(--c-ux)">
@@ -162,11 +162,50 @@
           <div class="f-front" aria-hidden="true"><span class="ff-num">01</span></div>
         </article>
 
-        <!-- PROJECT 2: BostonHacks 2026 -->
-        <article class="folder" data-project="outbound" data-tags="ux" style="--i:1; --sticker:var(--c-ux)">
-          <button type="button" class="f-tab" aria-controls="p2" aria-pressed="false"><span class="t-num">02</span><span class="t-name">BostonHacks</span></button>
+        <!-- PROJECT 2: KiP news app (in progress) -->
+        <article class="folder" data-project="kip" data-tags="ux" style="--i:1; --sticker:var(--c-ux)">
+          <button type="button" class="f-tab" aria-controls="p2" aria-pressed="false"><span class="t-num">02</span><span class="t-name">News app</span></button>
           <div class="f-back" aria-hidden="true"></div>
           <div class="f-paper" id="p2">
+            <div class="sheet">
+              <div class="media">
+                <div class="phones">
+                  <!-- Screens from the working prototype; the case study has more -->
+                  <div class="phone"><img loading="lazy" decoding="async" src="images/kip-marks.jpg" alt="KiP: story text with the marks in place: one sentence highlighted blue for two or more sources, and another with a dotted underline for one source"></div>
+                  <div class="phone"><img loading="lazy" decoding="async" src="images/kip-welcome.jpg" alt="KiP start screen: News that shows how it was checked, because Knowledge is Power, above a sample sentence marked as confirmed by two independent sources"></div>
+                  <div class="phone"><img loading="lazy" decoding="async" src="images/kip-source.jpg" alt="KiP source sheet for one claim, marked One source: this is the government&rsquo;s own count, every newsroom uses it, so it counts as one source"></div>
+                </div>
+              </div>
+              <div class="info">
+                <ul class="tags"><li class="tag tag--ux">UX</li><li class="tag tag--wip">In progress</li></ul>
+                <h3>KiP: News That Shows Its Sources</h3>
+                <p class="context">Personal project &middot; December 2026 to now</p>
+                <p class="links"><a class="pbtn pbtn--solid" href="kip-case-study.html">Read case study &rarr;</a></p>
+                <p class="blurb">A news app that marks how well each claim in a story is supported, then helps readers act on what they read. KiP is short for &ldquo;knowledge is power.&rdquo;</p>
+                <p class="result"><strong>So far</strong>A working prototype with 83 stories and 320 checked claims. Next step: testing it with readers.</p>
+                <p class="tools">app design &middot; UI/UX &middot; design system &middot; mobile-first design &middot; HTML / CSS &middot; JavaScript &middot; Python &middot; Claude &middot; Claude Code</p>
+                <details class="more">
+                  <summary>More details</summary>
+                  <dl class="facts">
+                    <dt>Question</dt>
+                    <dd>How can a news app show readers how well each fact is supported, without making them do the research themselves?</dd>
+                    <dt>How it works</dt>
+                    <dd>Each claim is marked as having two or more independent sources, one source, or not confirmed. Tap it to see the sources and why it got that mark.</dd>
+                    <dt>My role</dt>
+                    <dd>I came up with the idea, created the design system, set the sourcing rules and approve the stories. AI finds the articles and writes the drafts.</dd>
+                  </dl>
+                </details>
+              </div>
+            </div>
+          </div>
+          <div class="f-front" aria-hidden="true"><span class="ff-num">02</span></div>
+        </article>
+
+        <!-- PROJECT 3: BostonHacks 2026 -->
+        <article class="folder" data-project="outbound" data-tags="ux" style="--i:2; --sticker:var(--c-ux)">
+          <button type="button" class="f-tab" aria-controls="p3" aria-pressed="false"><span class="t-num">03</span><span class="t-name">BostonHacks</span></button>
+          <div class="f-back" aria-hidden="true"></div>
+          <div class="f-paper" id="p3">
             <div class="sheet">
               <div class="media">
                 <div class="phones">
@@ -200,10 +239,10 @@
               </div>
             </div>
           </div>
-          <div class="f-front" aria-hidden="true"><span class="ff-num">02</span></div>
+          <div class="f-front" aria-hidden="true"><span class="ff-num">03</span></div>
         </article>
 
-        <!-- PROJECT 3: Community app (Campfire). Hidden from the work section for now.
+        <!-- Community app (Campfire). Hidden from the work section for now.
              To show it again, remove this comment wrapper and renumber the folders after it
              (--i, t-num, ff-num and the p# ids) so they run in order.
         <article class="folder" data-tags="ux" style="--i:2; --sticker:var(--c-ux)">
@@ -245,89 +284,48 @@
         </article>
         -->
 
-        <!-- PROJECT 3 -->
-        <article class="folder" data-project="astro" data-tags="design" style="--i:2; --sticker:var(--c-design)">
-          <button type="button" class="f-tab f-tab--dark" aria-controls="p3" aria-pressed="false"><span class="t-num">03</span><span class="t-name">Astro socials</span></button>
-          <div class="f-back" aria-hidden="true"></div>
-          <div class="f-paper" id="p3">
-            <div class="sheet">
-              <div class="media">
-                <div class="car">
-                  <!-- Meeting template: used for the club's regular meetings -->
-                  <img loading="lazy" decoding="async" src="images/observatory-night.jpg" data-cap="Meeting template" alt="Observatory Night announcement: two observatory domes under a starry sky, with the date, time and room">
-                  <img loading="lazy" decoding="async" src="images/astro-first-meeting.jpg" data-cap="Meeting template" alt="First Meeting announcement made from the same meeting template, with the observatory domes">
-                  <img loading="lazy" decoding="async" src="images/astro-planetary-warfare.jpg" data-cap="Meeting template" alt="Planetary Warfare announcement made from the same meeting template, with a large moon">
-                  <!-- Journal Club template: a different kind of meeting, each post shows the paper being discussed -->
-                  <img loading="lazy" decoding="async" src="images/journal-club-lava-planets.jpg" data-cap="Journal Club template" alt="Journal Club announcement featuring a Nature Astronomy paper on lava planets">
-                  <img loading="lazy" decoding="async" src="images/journal-club.jpg" data-cap="Journal Club template" alt="Journal Club announcement featuring a paper on the cosmological time dilation of high-redshift quasars">
-                  <img loading="lazy" decoding="async" src="images/journal-club-pillars.jpg" data-cap="Journal Club template" alt="Journal Club announcement featuring a paper on magnetic fields in the Pillars of Creation">
-                  <img loading="lazy" decoding="async" src="images/journal-club-neutron-stars.jpg" data-cap="Journal Club template" alt="Journal Club announcement featuring a paper on thermonuclear explosions on neutron stars">
-                </div>
-              </div>
-              <div class="info">
-                <ul class="tags"><li class="tag tag--design">Design</li></ul>
-                <h3>BU Astronomical Society Social Media</h3>
-                <p class="context">Social Media Coordinator &middot; BU Astronomical Society &middot; Aug 2025&ndash;May 2026</p>
-                <p class="blurb">Reusable Canva templates that give the club&rsquo;s meeting announcements a consistent, recognizable look.</p>
-                <p class="result"><strong>Result</strong>Averaged 3000+ views per post and achieved attendance of 40+ new members for meetings.</p>
-                <p class="tools">Canva</p>
-                <details class="more">
-                  <summary>More details</summary>
-                  <dl class="facts">
-                    <dt>Goal</dt>
-                    <dd>Announce club meetings with a consistent, recognizable look.</dd>
-                    <dt>What I did</dt>
-                    <dd>Designed reusable Canva templates, one for regular meetings and one for Journal Club, and used them to announce meetings all year.</dd>
-                    <dt>Outreach</dt>
-                    <dd>Led outreach initiatives and recruited 40+ new members in support of the club&rsquo;s mission, &ldquo;Space for All,&rdquo; producing weekly Instagram graphics that increased visibility for club events.</dd>
-                    <dt>Meeting template</dt>
-                    <dd>One template I created in Canva and used to announce different club meetings throughout the semester, from our first meeting to Planetary Warfare and Observatory Night.</dd>
-                    <dt>Journal Club template</dt>
-                    <dd>A second template for a type of meeting that was different from our usual ones, where members discuss a research article. Each post features the paper being discussed, from lava planets and distant quasars to the Pillars of Creation and neutron stars.</dd>
-                  </dl>
-                </details>
-              </div>
-            </div>
-          </div>
-          <div class="f-front" aria-hidden="true"><span class="ff-num">03</span></div>
-        </article>
-
-        <!-- PROJECT 4 -->
-        <article class="folder" data-project="mhon" data-tags="design" style="--i:3; --sticker:var(--c-design)">
-          <button type="button" class="f-tab f-tab--dark" aria-controls="p4" aria-pressed="false"><span class="t-num">04</span><span class="t-name">Infographics</span></button>
+        <!-- PROJECT 4: Graphic design (club posts and client infographics together) -->
+        <article class="folder" data-project="graphic" data-tags="design" style="--i:3; --sticker:var(--c-design)">
+          <button type="button" class="f-tab f-tab--dark" aria-controls="p4" aria-pressed="false"><span class="t-num">04</span><span class="t-name">Graphic design</span></button>
           <div class="f-back" aria-hidden="true"></div>
           <div class="f-paper" id="p4">
             <div class="sheet">
               <div class="media">
                 <div class="car">
-                  <img loading="lazy" decoding="async" src="images/mhon-harmful-practices.jpg" data-cap="Harmful practices · Pinterest size" alt="Harmful Employer Practices According to Caregivers with Cancer infographic, tall Pinterest version">
-                  <img loading="lazy" decoding="async" src="images/mhon-harmful-practices-linkedin.jpg" data-cap="Harmful practices · LinkedIn size" alt="Harmful Employer Practices According to Caregivers with Cancer infographic, wide LinkedIn version">
-                  <img loading="lazy" decoding="async" src="images/mhon-self-care.jpg" data-cap="Study summary · full graphic" alt="How Employers Can Support Caregivers with Cancer: The Impact of Self Care, a long infographic summarizing a study">
-                  <img loading="lazy" decoding="async" src="images/mhon-self-care-1.jpg" data-cap="Study summary · close-up 1 of 3" alt="Close-up of the summary infographic: the title and what self-care is">
-                  <img loading="lazy" decoding="async" src="images/mhon-self-care-2.jpg" data-cap="Study summary · close-up 2 of 3" alt="Close-up of the summary infographic: proactively promoting employee well-being and perceived organizational support, with caregiver quotes">
-                  <img loading="lazy" decoding="async" src="images/mhon-self-care-3.jpg" data-cap="Study summary · close-up 3 of 3" alt="Close-up of the summary infographic: more flexibility, less stress, and six practical employer interventions">
+                  <!-- Pictures 1-7: BU Astronomical Society posts. The "see the posts" link opens at picture 1. -->
+                  <img loading="lazy" decoding="async" src="images/observatory-night.jpg" data-cap="Club post · meeting template" alt="Observatory Night announcement: two observatory domes under a starry sky, with the date, time and room">
+                  <img loading="lazy" decoding="async" src="images/astro-first-meeting.jpg" data-cap="Club post · meeting template" alt="First Meeting announcement made from the same meeting template, with the observatory domes">
+                  <img loading="lazy" decoding="async" src="images/astro-planetary-warfare.jpg" data-cap="Club post · meeting template" alt="Planetary Warfare announcement made from the same meeting template, with a large moon">
+                  <img loading="lazy" decoding="async" src="images/journal-club-lava-planets.jpg" data-cap="Club post · Journal Club template" alt="Journal Club announcement featuring a Nature Astronomy paper on lava planets">
+                  <img loading="lazy" decoding="async" src="images/journal-club.jpg" data-cap="Club post · Journal Club template" alt="Journal Club announcement featuring a paper on the cosmological time dilation of high-redshift quasars">
+                  <img loading="lazy" decoding="async" src="images/journal-club-pillars.jpg" data-cap="Club post · Journal Club template" alt="Journal Club announcement featuring a paper on magnetic fields in the Pillars of Creation">
+                  <img loading="lazy" decoding="async" src="images/journal-club-neutron-stars.jpg" data-cap="Club post · Journal Club template" alt="Journal Club announcement featuring a paper on thermonuclear explosions on neutron stars">
+                  <!-- Pictures 8-13: Mom's Hierarchy of Needs infographics. The "see the infographics" link opens at picture 8
+                       (data-slide="8" in the experience list), so change that number if you add or remove pictures above. -->
+                  <img loading="lazy" decoding="async" src="images/mhon-harmful-practices.jpg" data-cap="Infographic · harmful practices · Pinterest size" alt="Harmful Employer Practices According to Caregivers with Cancer infographic, tall Pinterest version">
+                  <img loading="lazy" decoding="async" src="images/mhon-harmful-practices-linkedin.jpg" data-cap="Infographic · harmful practices · LinkedIn size" alt="Harmful Employer Practices According to Caregivers with Cancer infographic, wide LinkedIn version">
+                  <img loading="lazy" decoding="async" src="images/mhon-self-care.jpg" data-cap="Infographic · study summary · full graphic" alt="How Employers Can Support Caregivers with Cancer: The Impact of Self Care, a long infographic summarizing a study">
+                  <img loading="lazy" decoding="async" src="images/mhon-self-care-1.jpg" data-cap="Infographic · study summary · close-up 1 of 3" alt="Close-up of the summary infographic: the title and what self-care is">
+                  <img loading="lazy" decoding="async" src="images/mhon-self-care-2.jpg" data-cap="Infographic · study summary · close-up 2 of 3" alt="Close-up of the summary infographic: proactively promoting employee well-being and perceived organizational support, with caregiver quotes">
+                  <img loading="lazy" decoding="async" src="images/mhon-self-care-3.jpg" data-cap="Infographic · study summary · close-up 3 of 3" alt="Close-up of the summary infographic: more flexibility, less stress, and six practical employer interventions">
                 </div>
               </div>
               <div class="info">
                 <ul class="tags"><li class="tag tag--design">Design</li></ul>
-                <h3>Research Infographics for Caregivers</h3>
-                <p class="context">Graphic Design &amp; Branding Apprentice &middot; Mom&rsquo;s Hierarchy of Needs, LLC &middot; FORGE Design Studios &middot; Jun&ndash;Aug 2026</p>
-                <p class="blurb">Infographics that turn a study on employer practices for caregivers with cancer into something employers can understand at a glance.</p>
-                <p class="result"><strong>Result</strong>Produced graphics that matched existing branding for both Pinterest and LinkedIn to help inform employers on best practices for employees who are caregivers with cancer.</p>
-                <p class="tools">Figma</p>
+                <h3>Social Posts and Infographics</h3>
+                <p class="context">BU Astronomical Society &middot; Mom&rsquo;s Hierarchy of Needs, LLC (FORGE Design Studios) &middot; Aug 2025&ndash;Aug 2026</p>
+                <p class="blurb">Instagram posts for a student club and research infographics for a client, both designed to be understood at a glance.</p>
+                <p class="result"><strong>Result</strong>Club posts averaged 3,000+ views and helped bring in 40+ new members. The infographics matched the client&rsquo;s existing branding, sized for Pinterest and LinkedIn.</p>
+                <p class="tools">Canva &middot; Figma</p>
                 <details class="more">
                   <summary>More details</summary>
                   <dl class="facts">
-                    <dt>Goal</dt>
-                    <dd>Turn findings from a study on caregivers with cancer into infographics employers can understand quickly.</dd>
-                    <dt>What I did</dt>
-                    <dd>Designed a set of infographics in Figma, including versions sized for Pinterest and LinkedIn, and a larger summary graphic of the study. I followed the organization&rsquo;s existing brand and color palette closely.</dd>
-                    <dt>Process</dt>
-                    <dd>Designed branding assets, infographics and social media content in Figma, refining them through multiple rounds of client feedback, then presented my design process and final iterations to the client/founder and 20+ fellow students.</dd>
-                    <dt>Harmful employer practices</dt>
-                    <dd>A set of infographics created in Figma from a study by MHON, one sized for Pinterest and one for LinkedIn. They were designed carefully around MHON&rsquo;s existing branding and color palette, which the designers were asked to stick to very closely.</dd>
-                    <dt>Study summary</dt>
-                    <dd>A larger infographic created in Figma as a summary of a larger study done by MHON, also designed with their existing branding in mind. It covers what self-care is, what the statistics say about its benefits, and practical ways employers can help.</dd>
+                    <dt>Club posts</dt>
+                    <dd>As Social Media Coordinator for the BU Astronomical Society (Aug 2025&ndash;May 2026), I designed two reusable Canva templates that gave the club a consistent, recognizable look: one for regular meetings, and one for Journal Club that features the paper being discussed.</dd>
+                    <dt>Client infographics</dt>
+                    <dd>As a Graphic Design &amp; Branding Apprentice for Mom&rsquo;s Hierarchy of Needs (Jun&ndash;Aug 2026), I turned a study on caregivers with cancer into Figma infographics that show employers how they can help, plus a longer summary graphic of the study.</dd>
+                    <dt>Working with a client</dt>
+                    <dd>I kept closely to the organization&rsquo;s brand and color palette, refined the graphics through multiple rounds of client feedback, then presented my process and final versions to the founder and 20+ fellow students.</dd>
                   </dl>
                 </details>
               </div>
@@ -344,7 +342,7 @@
             <div class="sheet">
               <div class="media">
                 <div class="car">
-                  <img loading="lazy" decoding="async" src="images/clear-skies-chart.png" alt="Line chart with stars as points: a clear-sky forecast comes true 72% of the time one day ahead, 66% at three days, 56% at six days and 43% at seven days, compared with 32% on any night">
+                  <img loading="lazy" decoding="async" style="rotate: none; border-radius: 0;" src="images/clear-skies-chart.png?v=2" alt="Line chart made with Matplotlib: a clear-sky forecast comes true 72% of the time one day ahead, 66% at three days, 56% at six days and 43% at seven days, compared with 32% on any night">
                 </div>
               </div>
               <div class="info">
@@ -550,13 +548,13 @@
               <span class="xp-where">Mom&rsquo;s Hierarchy of Needs &middot; FORGE Design Studios</span>
               <b class="xp-head">Designing for a real client</b>
               <span class="xp-text">Infographics for LinkedIn and Pinterest, plus social content, refined through client feedback.</span>
-              <a class="xp-link" href="#work" data-open="mhon">see the infographics &rarr;</a>
+              <a class="xp-link" href="#work" data-open="graphic" data-slide="8">see the infographics &rarr;</a>
             </li>
             <li>
               <span class="xp-where">BU Astronomical Society</span>
               <b class="xp-head">Design that brings people in</b>
               <span class="xp-text">Social media coordinator, now treasurer managing a $2,000+ budget. Post templates that helped bring in 40+ members.</span>
-              <a class="xp-link" href="#work" data-open="astro">see the posts &rarr;</a>
+              <a class="xp-link" href="#work" data-open="graphic" data-slide="1">see the posts &rarr;</a>
             </li>
             <li>
               <span class="xp-where">NASA SHIELD DRIVE Science Center, BU</span>
@@ -679,6 +677,6 @@
   <p class="lightbox-caption"></p>
 </dialog>
 
-<script src="desk.js?v=14"></script>
+<script src="desk.js?v=15"></script>
 </body>
 </html>

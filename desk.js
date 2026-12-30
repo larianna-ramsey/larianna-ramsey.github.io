@@ -184,6 +184,7 @@
       media.appendChild(p); media.appendChild(n); media.appendChild(count);
     }
     show(0);
+    car.showPicture = show;                                    // used by links with data-slide
   });
 
   /* ---------- phone screens and sketches: click one to see them all bigger ---------- */
@@ -360,6 +361,8 @@
       else for (var i = 0; i < folders.length; i++) {                  // otherwise the first folder with that tag
         if ((' ' + folders[i].getAttribute('data-tags') + ' ').indexOf(' ' + tag + ' ') > -1) { idx = i; break; }
       }
+      var slide = parseInt(a.getAttribute('data-slide'), 10), car = $('.car', folders[idx]);
+      if (slide && car && car.showPicture) car.showPicture(slide - 1);   // e.g. data-slide="8" opens at the 8th picture
       arrive(true);
       scrollToDrawer();
       after(450, function () { choose(idx); });
