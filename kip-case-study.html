@@ -13,7 +13,7 @@
   <meta property="og:title" content="KiP Case Study | Larianna Ramsey">
   <meta property="og:description" content="KiP is a news app prototype that marks how well each claim in a story is supported, then helps readers act on it. In progress.">
   <meta property="og:url" content="https://larianna-ramsey.github.io/kip-case-study.html">
-  <meta property="og:image" content="https://larianna-ramsey.github.io/images/og-kip.jpg">
+  <meta property="og:image" content="https://larianna-ramsey.github.io/images/og-kip.jpg?v=1230">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
   <meta property="og:image:alt" content="KiP case study: three screens from the app">
@@ -82,18 +82,18 @@
   </section>
 
   <!-- ============ SCREENS ============
-       Screens from the working prototype, December 29, 2026 -->
+       Screens taken December 30, 2026, from that day's 11:42 AM update. Retake them all together and change the date in the label and note below. -->
   <section class="case-screens" aria-label="Screens from the app">
     <div class="wrap">
-      <p class="sec-num">the app so far</p>
+      <p class="sec-num">the app on december 30, 2026</p>
       <div class="phones phones--five">
-        <div class="phone"><img src="images/kip-welcome.jpg" alt="Start screen: News that shows how it was checked, because Knowledge is Power, above a sample sentence marked as confirmed by two independent sources"></div>
-        <div class="phone"><img src="images/kip-article.jpg" alt="A story about a tribe getting back land along the Elwha River, labeled as written by AI and approved by a person, with a summary of how many claims are confirmed"></div>
-        <div class="phone"><img src="images/kip-marks.jpg" alt="Story text with the marks in place: one sentence highlighted blue for two or more sources, and another with a dotted underline for one source"></div>
-        <div class="phone"><img src="images/kip-source.jpg" alt="Source sheet for one claim, marked One source: this is the government&rsquo;s own count, every newsroom uses it, so it counts as one source"></div>
-        <div class="phone"><img src="images/kip-act.jpg" alt="Take action: a link to find a food bank nearby and a guide to reapplying for food assistance, each with how long it takes"></div>
+        <div class="phone"><img src="images/kip-today.jpg?v=1230" alt="Today screen dated Wednesday, December 30, updated at 11:42 AM, with topic filters and the top stories"></div>
+        <div class="phone"><img src="images/kip-article.jpg?v=1230" alt="A story about flooding in the Bay Area, labeled as written by AI and approved by a person on December 30, 2026"></div>
+        <div class="phone"><img src="images/kip-marks.jpg?v=1230" alt="Story text with the marks in place: one sentence highlighted blue for two or more sources, and another with a dotted underline for one source"></div>
+        <div class="phone"><img src="images/kip-source.jpg?v=1230" alt="Source sheet for one claim, marked One source: the number comes from Ukraine&rsquo;s president, as reported by ABC News on December 30"></div>
+        <div class="phone"><img src="images/kip-act.jpg?v=1230" alt="Take action: get emergency alerts for your county, find an open shelter, or sign up to help after disasters, each with how long it takes"></div>
       </div>
-      <p class="case-note">Start, open a story, read the marks, check a source, take action. Screens from the working prototype.</p>
+      <p class="case-note">Open today&rsquo;s stories, read one, see the marks, check a source, take action. All screens on this page were taken on December 30, 2026, and show the stories in the app that day. The top stories change as the news does.</p>
     </div>
   </section>
 
@@ -112,13 +112,13 @@
       <div><span class="st-num">02</span><h2>How it works</h2></div>
       <div class="case-sec-body">
         <p>Every main claim in a story gets one of three marks. Tap a marked sentence to see its sources and why it got that mark.</p>
-        <!-- Counts are from docs/app.js in the kip-news-app folder: 83 approved stories on December 29, 2026 -->
+        <!-- Counts are from docs/app.js in the kip-news-app folder: 84 approved stories on December 30, 2026 -->
         <dl class="marks">
-          <div><dt><span class="mk mk--ok">2+ sources</span></dt><dd>At least two sources got the fact on their own, such as two witnesses or both sides of a court case.</dd><dd class="n">212<small>claims</small></dd></div>
-          <div><dt><span class="mk mk--one">1 source</span></dt><dd>It all traces back to one place, no matter how many outlets repeated it.</dd><dd class="n">96<small>claims</small></dd></div>
-          <div><dt><span class="mk mk--open">Not confirmed</span></dt><dd>The sources disagree, or none of them settles it.</dd><dd class="n">12<small>claims</small></dd></div>
+          <div><dt><span class="mk mk--ok">2+ sources</span></dt><dd>At least two sources got the fact on their own, such as two witnesses or both sides of a court case.</dd><dd class="n">217<small>claims</small></dd></div>
+          <div><dt><span class="mk mk--one">1 source</span></dt><dd>It all traces back to one place, no matter how many outlets repeated it.</dd><dd class="n">99<small>claims</small></dd></div>
+          <div><dt><span class="mk mk--open">Not confirmed</span></dt><dd>The sources disagree, or none of them settles it.</dd><dd class="n">11<small>claims</small></dd></div>
         </dl>
-        <p class="fine">All 320 claims in the 83 stories in the prototype on December 29, 2026.</p>
+        <p class="fine">All 327 claims in the 84 stories in the app on December 30, 2026.</p>
         <p>A story only appears when more than half of its claims are confirmed. The weaker claims stay in and stay marked, instead of being quietly cut or reworded.</p>
       </div>
     </section>
@@ -133,7 +133,7 @@
           <li><b>Where it looks first.</b> A list of newsrooms I approved, leaving out any owned by billionaires.</li>
           <li><b>What gets published.</b> A story stays a draft until I approve it. If its text, sources or photo change, it goes back to being a draft.</li>
         </ul>
-        <p>A script checks every story against these rules before each update.</p>
+        <p>AI looks for new stories three times a day, and a script checks every story against these rules before each update.</p>
       </div>
     </section>
 
@@ -145,42 +145,42 @@
       <div class="case-wide">
         <div class="page-notes page-notes--decisions">
           <figure class="page-note">
-            <div class="phones"><div class="phone"><img src="images/kip-marks.jpg" loading="lazy" alt="Story text with the marks in place: one sentence highlighted blue for two or more sources, and another with a dotted underline for one source"></div></div>
+            <div class="phones"><div class="phone"><img src="images/kip-marks.jpg?v=1230" loading="lazy" alt="Story text with the marks in place: one sentence highlighted blue for two or more sources, and another with a dotted underline for one source"></div></div>
             <figcaption>
               <h3>Marks inside the sentence</h3>
               <p>The marks sit on the words they describe instead of in a list at the end. Each one has its own line style as well as its own color, so telling them apart doesn&rsquo;t depend on color alone.</p>
             </figcaption>
           </figure>
           <figure class="page-note">
-            <div class="phones"><div class="phone"><img src="images/kip-source.jpg" loading="lazy" alt="Source sheet for one claim, marked One source: this is the government&rsquo;s own count, every newsroom uses it, so it counts as one source"></div></div>
+            <div class="phones"><div class="phone"><img src="images/kip-one-source.jpg?v=1230" loading="lazy" alt="Source sheet for one claim, marked One source: this is the government&rsquo;s own count, every newsroom uses it, so it counts as one source"></div></div>
             <figcaption>
               <h3>One fact, one source</h3>
               <p>Tapping a claim explains its mark in plain words. Here, several outlets reported the number, but they all used the government&rsquo;s own count, so it counts as one source.</p>
             </figcaption>
           </figure>
           <figure class="page-note">
-            <div class="phones"><div class="phone"><img src="images/kip-unknown.jpg" loading="lazy" alt="How we know this: a list of claims with their marks, one of them not confirmed, above a section called What we still don&rsquo;t know"></div></div>
+            <div class="phones"><div class="phone"><img src="images/kip-unknown.jpg?v=1230" loading="lazy" alt="How we know this: a list of claims with their marks, one of them not confirmed, above a section called What we still don&rsquo;t know"></div></div>
             <figcaption>
               <h3>Saying what isn&rsquo;t known</h3>
               <p>Each story has a page that lists every claim with its mark, then the questions nobody has answered yet.</p>
             </figcaption>
           </figure>
           <figure class="page-note">
-            <div class="phones"><div class="phone"><img src="images/kip-leave-out.jpg" loading="lazy" alt="Setup, step 3 of 3: Anything you&rsquo;d rather not see? Choices are sexual violence, police violence, racism, homophobia and transphobia, and death"></div></div>
+            <div class="phones"><div class="phone"><img src="images/kip-leave-out.jpg?v=1230" loading="lazy" alt="Setup, step 3 of 3: Anything you&rsquo;d rather not see? Choices are sexual violence, police violence, racism, homophobia and transphobia, and death"></div></div>
             <figcaption>
               <h3>Choosing what to skip</h3>
               <p>News can be hard to read. During setup, readers can leave out stories about things like sexual violence or racism, and change their mind at any time.</p>
             </figcaption>
           </figure>
           <figure class="page-note">
-            <div class="phones"><div class="phone"><img src="images/kip-act.jpg" loading="lazy" alt="Take action: a link to find a food bank nearby and a guide to reapplying for food assistance, each with how long it takes"></div></div>
+            <div class="phones"><div class="phone"><img src="images/kip-act.jpg?v=1230" loading="lazy" alt="Take action: get emergency alerts for your county, find an open shelter, or sign up to help after disasters, each with how long it takes"></div></div>
             <figcaption>
               <h3>From reading to doing</h3>
-              <p>Every story ends with something to do about it, such as finding a food bank or a guide to reapplying for help, with how long it takes.</p>
+              <p>Every story ends with something to do about it, such as signing up for emergency alerts or finding an open shelter, with how long it takes.</p>
             </figcaption>
           </figure>
           <figure class="page-note">
-            <div class="phones"><div class="phone"><img src="images/kip-about.jpg" loading="lazy" alt="About KiP: AI writes KiP, and a person approves it, with sections on who writes the stories and how a story is checked"></div></div>
+            <div class="phones"><div class="phone"><img src="images/kip-about.jpg?v=1230" loading="lazy" alt="About KiP: AI writes KiP, and a person approves it, with sections on who writes the stories and how a story is checked"></div></div>
             <figcaption>
               <h3>Open about using AI</h3>
               <p>Each story says that AI wrote it and when a person approved it. A page in the app explains how stories are checked and what can go wrong.</p>
@@ -197,9 +197,8 @@
         <ul class="case-list">
           <li><b>Test the marks.</b> Give three to five people a story, ask which claim is the least certain, and see whether they can tell.</li>
           <li><b>Check what &ldquo;1 source&rdquo; means to people.</b> It should read as &ldquo;less certain,&rdquo; not &ldquo;wrong.&rdquo;</li>
-          <li><b>Redesign from what I learn,</b> then put the updated version online.</li>
+          <li><b>Redesign</b> from what I learn.</li>
         </ul>
-        <p class="fine">Elwha River photo in the screens: <a href="https://commons.wikimedia.org/wiki/File:Elwha_River_2022.jpg" target="_blank" rel="noopener">Sea Cow</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener">CC BY-SA 4.0</a>.</p>
       </div>
     </section>
 
