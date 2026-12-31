@@ -62,9 +62,8 @@
   <!-- ============ HEADER ============ -->
   <section class="case-hero wrap">
     <a class="case-back" href="index.html#work">&larr; all work</a>
-    <p class="sec-num">case study &middot; data analysis</p>
     <h1 class="sec-title">clear skies: stargazing forecast <em>analysis</em></h1>
-    <p class="case-lede">Stargazing nights get announced days before anyone knows if the sky will be clear. I compared 1,062 nights of Boston forecasts with what the sky actually did, to find out how far ahead you can trust one.</p>
+    <p class="case-lede">Stargazing nights get announced days before anyone knows if the sky will be clear, so I compared 1,062 nights of Boston forecasts with what the sky actually did to figure out how far ahead a forecast can be trusted.</p>
     <p style="margin: 1.8rem 0 0;"><a class="pbtn pbtn--solid" href="https://github.com/larianna-ramsey/clear-skies-boston" target="_blank" rel="noopener">See the code &#8599;</a></p>
     <dl class="case-meta">
       <div><dt>Project</dt><dd>Personal project</dd></div>
@@ -87,21 +86,21 @@
   <div class="wrap case-body">
 
     <section class="case-sec">
-      <div><span class="st-num">01</span><h2>The problem</h2></div>
+      <div><h2>The problem</h2></div>
       <div class="case-sec-body">
-        <p>Planning a stargazing night means picking a date before you can know the sky. BU&rsquo;s public observatory nights, for example, <a href="https://www.bu.edu/astronomy/community/open-night-observatory/faq-and-contact-form/" target="_blank" rel="noopener">release tickets on a Thursday</a> for the following Wednesday, then cancel if it&rsquo;s cloudy. I&rsquo;ve helped lead stargazing with the BU Astronomical Society, so I wanted to know what a forecast that far ahead is really worth.</p>
-        <div class="case-callout"><strong>Question</strong>How many days ahead can you trust a clear-sky forecast in Boston?</div>
+        <p>Planning a stargazing night means picking a date before you know what the sky will look like. BU&rsquo;s public observatory nights, for example, <a href="https://www.bu.edu/astronomy/community/open-night-observatory/faq-and-contact-form/" target="_blank" rel="noopener">release tickets on a Thursday</a> for the following Wednesday, and are cancelled if it is cloudy. I have helped lead stargazing with the BU Astronomical Society, so I wanted to figure out how much a forecast that far ahead can actually be trusted.</p>
+        <div class="case-callout"><strong>Question</strong>How many days ahead can a clear-sky forecast in Boston be trusted?</div>
       </div>
     </section>
 
     <section class="case-sec">
-      <div><span class="st-num">02</span><h2>How it works</h2></div>
+      <div><h2>How it works</h2></div>
       <div class="case-sec-body">
-        <p>I needed two things: what the forecast said, and what the sky actually did. A forecast has to be checked against something real, not another computer model.</p>
+        <p>To answer this, I needed to compare what the forecast said with what the sky actually did, using real observations instead of another computer model.</p>
         <ul class="case-list">
-          <li><b>What was predicted.</b> Past forecasts for each night, made one to seven days before it.</li>
-          <li><b>What really happened.</b> Hourly sky reports from Logan Airport.</li>
-          <li><b>What counts as clear.</b> Clouds covering 30% of the sky or less, averaged over 8 to 10 PM.</li>
+          <li><b>What was predicted.</b> I used past forecasts for each night, made one to seven days before it.</li>
+          <li><b>What actually happened.</b> I used hourly sky reports from Logan Airport.</li>
+          <li><b>What counts as clear.</b> I counted a night as clear if clouds covered 30% of the sky or less, averaged over 8 to 10 PM.</li>
         </ul>
         <p class="case-sub">matching them up in SQL</p>
         <pre class="sql" tabindex="0" aria-label="SQL query, simplified from the project code"><code><span class="k">WITH</span> calls <span class="k">AS</span> (
@@ -121,35 +120,35 @@
     </section>
 
     <section class="case-sec">
-      <div><span class="st-num">03</span><h2>What I found</h2></div>
+      <div><h2>What I found</h2></div>
       <div class="case-sec-body">
         <ul class="case-list">
-          <li><b>Three days ahead gets you most of the way.</b> A clear forecast is right 66% of the time at three days. Waiting until the day before only raises that to 72%.</li>
-          <li><b>Six days ahead is a gamble.</b> It&rsquo;s right 56% of the time, so more than 4 in 10 of those nights would be cancelled.</li>
-          <li><b>A cloudy forecast isn&rsquo;t final.</b> Six days out, 23% of the nights that weren&rsquo;t forecast to be clear turned out clear anyway.</li>
-          <li><b>Accuracy can fool you.</b> Guessing &ldquo;cloudy&rdquo; every night would be right 68% of the time and never see a star. That&rsquo;s why I looked at how often &ldquo;clear&rdquo; came true instead.</li>
+          <li><b>Three days ahead is a good time to decide.</b> A clear forecast came true 66% of the time at three days, and waiting until the day before only raised that to 72%.</li>
+          <li><b>Six days ahead is too early to be sure.</b> A clear forecast came true 56% of the time, so more than 4 in 10 of those nights would end up being cancelled.</li>
+          <li><b>A cloudy forecast can still change.</b> Six days out, 23% of the nights that weren&rsquo;t forecast to be clear ended up being clear anyway.</li>
+          <li><b>Accuracy on its own is misleading.</b> Guessing &ldquo;cloudy&rdquo; every night would be right 68% of the time, but it would never find a clear night. This is why I looked at how often a &ldquo;clear&rdquo; forecast came true instead.</li>
         </ul>
-        <div class="case-callout"><strong>What I&rsquo;d recommend</strong>Pick a date a week out, make the final call three days before, and have an indoor backup ready.</div>
+        <div class="case-callout"><strong>What I&rsquo;d recommend</strong>Pick a date about a week out, make the final decision three days before, and have an indoor backup plan ready.</div>
       </div>
     </section>
 
     <section class="case-sec">
-      <div><span class="st-num">04</span><h2>From yes or no to a percentage</h2></div>
+      <div><h2>From yes or no to a percentage</h2></div>
       <div class="case-sec-body">
-        <p>&ldquo;Clear&rdquo; or &ldquo;cloudy&rdquo; isn&rsquo;t much to plan with, so I trained a logistic regression to give the chance of a clear night instead. It uses the two most recent forecasts and the time of year. It learned from 2024 and 2025, then I tested it on 355 nights from 2026 that it had never seen.</p>
+        <p>A forecast of &ldquo;clear&rdquo; or &ldquo;cloudy&rdquo; doesn&rsquo;t give much to plan with, so I trained a logistic regression model to give the chance of a clear night instead. It uses the two most recent forecasts and the time of year. I trained it on 2024 and 2025, and then tested it on 355 nights from 2026 that it had never seen.</p>
         <figure class="chart">
           <div class="chart-scroll" tabindex="0" role="group" aria-label="Chart"><img src="images/clear-skies-model.png" width="1440" height="864" loading="lazy" alt="Bar chart: how much the model beats a plain guess, by days ahead. 43% at one day, 39% at two, 35% at three, 27% at four, 15% at five and 7% at six."></div>
           <figcaption>Made with Matplotlib, from the same script.</figcaption>
         </figure>
-        <p>One day ahead, the percentages hold up: when the model said about 80%, the sky was clear 83% of the time. It has limits, though. It didn&rsquo;t pick noticeably better nights than the simple 30% rule, and by six days it&rsquo;s barely better than a guess.</p>
+        <p>One day ahead, the percentages held up well. When the model said there was about an 80% chance, the sky was clear 83% of the time. That being said, it didn&rsquo;t pick noticeably better nights than the simple 30% rule, and by six days ahead, it was barely better than a guess.</p>
       </div>
     </section>
 
     <section class="case-sec">
-      <div><span class="st-num">05</span><h2>What&rsquo;s next</h2></div>
+      <div><h2>What&rsquo;s next</h2></div>
       <div class="case-sec-body">
-        <p>Clear isn&rsquo;t the same as good for stargazing. A bright moon can hide faint stars, so I&rsquo;d add moonlight next, then design a simple &ldquo;go, maybe or no&rdquo; screen for anyone planning a night out under the stars.</p>
-        <p>I&rsquo;d also check it against more than one spot. Logan is right on the harbor, and thin, high clouds are hard to see at night, so some &ldquo;clear&rdquo; nights may have been hazy.</p>
+        <p>A clear sky isn&rsquo;t always a good sky for stargazing. A bright moon can hide faint stars, so I would add moonlight next, and then design a simple &ldquo;go, maybe, or no&rdquo; screen for anyone who is planning a night out under the stars.</p>
+        <p>I would also check it against more than one location. Logan is right on the harbor, and thin, high clouds are hard to see at night, so some of the &ldquo;clear&rdquo; nights may have actually been hazy.</p>
         <p class="bars-note" style="margin-bottom: 0;">Forecasts: <a href="https://open-meteo.com/" target="_blank" rel="noopener">Open-Meteo</a>, CC BY 4.0. Sky reports: <a href="https://mesonet.agron.iastate.edu/" target="_blank" rel="noopener">Iowa Environmental Mesonet</a>.</p>
       </div>
     </section>

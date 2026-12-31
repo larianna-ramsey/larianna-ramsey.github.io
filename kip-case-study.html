@@ -67,10 +67,9 @@
   <!-- ============ HEADER ============ -->
   <section class="case-hero wrap">
     <a class="case-back" href="index.html#work">&larr; all work</a>
-    <p class="sec-num">case study &middot; ui/ux design</p>
     <h1 class="sec-title">news that shows its <em>sources</em></h1>
     <ul class="tags"><li class="tag tag--ux">UX</li><li class="tag tag--wip">In progress</li></ul>
-    <p class="case-lede"><b>KiP</b>, short for &ldquo;knowledge is power,&rdquo; is a news app that marks how well each claim in a story is supported, then helps readers act on what they read.</p>
+    <p class="case-lede"><b>KiP</b>, which is short for &ldquo;knowledge is power,&rdquo; is a news app that shows readers how well each claim in a story is supported, and then helps them act on what they read.</p>
     <p style="margin: 1.8rem 0 0;"><a class="pbtn pbtn--solid" href="https://kip-news.netlify.app/" target="_blank" rel="noopener">Try the app &#8599;</a></p>
     <dl class="case-meta">
       <div><dt>Project</dt><dd>Personal project</dd></div>
@@ -84,7 +83,6 @@
        Screens taken December 30, 2026, from that day's 11:42 AM update. Retake them all together and change the date in the label and note below. -->
   <section class="case-screens" aria-label="Screens from the app">
     <div class="wrap">
-      <p class="sec-num">the app on december 30, 2026</p>
       <div class="phones phones--five">
         <div class="phone"><img src="images/kip-today.jpg?v=1230" alt="Today screen dated Wednesday, December 30, updated at 11:42 AM, with topic filters and the top stories"></div>
         <div class="phone"><img src="images/kip-article.jpg?v=1230" alt="A story about flooding in the Bay Area, labeled as written by AI and approved by a person on December 30, 2026"></div>
@@ -92,7 +90,7 @@
         <div class="phone"><img src="images/kip-source.jpg?v=1230" alt="Source sheet for one claim, marked One source: the number comes from Ukraine&rsquo;s president, as reported by ABC News on December 30"></div>
         <div class="phone"><img src="images/kip-act.jpg?v=1230" alt="Take action: get emergency alerts for your county, find an open shelter, or sign up to help after disasters, each with how long it takes"></div>
       </div>
-      <p class="case-note">Open today&rsquo;s stories, read one, see the marks, check a source, take action. All screens on this page were taken on December 30, 2026, and show the stories in the app that day. The top stories change as the news does.</p>
+      <p class="case-note">All of the screens on this page were taken on December 30, 2026, and show the stories that were in the app that day. The top stories change as the news does.</p>
     </div>
   </section>
 
@@ -100,89 +98,89 @@
   <div class="wrap case-body">
 
     <section class="case-sec">
-      <div><span class="st-num">01</span><h2>The problem</h2></div>
+      <div><h2>The problem</h2></div>
       <div class="case-sec-body">
-        <p>A news story can mix facts that several people saw for themselves with facts that all come from one press release, and on the page they look the same. Reading more articles doesn&rsquo;t always help, because five outlets can repeat the same source.</p>
+        <p>A news story can include facts that several people saw for themselves alongside facts that all came from one press release, and on the page, they look exactly the same. Reading more articles doesn&rsquo;t always help either, because five different outlets can all be repeating the same source.</p>
         <div class="case-callout"><strong>Question</strong>How can a news app show readers how well each fact is supported, without making them do the research themselves?</div>
       </div>
     </section>
 
     <section class="case-sec">
-      <div><span class="st-num">02</span><h2>How it works</h2></div>
+      <div><h2>How it works</h2></div>
       <div class="case-sec-body">
-        <p>Every main claim in a story gets one of three marks. Tap a marked sentence to see its sources and why it got that mark.</p>
+        <p>Every main claim in a story gets one of three marks. The user can tap on a marked sentence to see its sources, and why it was marked that way.</p>
         <!-- Counts are from docs/app.js in the kip-news-app folder: 84 approved stories on December 30, 2026 -->
         <dl class="marks">
-          <div><dt><span class="mk mk--ok">2+ sources</span></dt><dd>At least two sources got the fact on their own, such as two witnesses or both sides of a court case.</dd><dd class="n">217<small>claims</small></dd></div>
-          <div><dt><span class="mk mk--one">1 source</span></dt><dd>It all traces back to one place, no matter how many outlets repeated it.</dd><dd class="n">99<small>claims</small></dd></div>
+          <div><dt><span class="mk mk--ok">2+ sources</span></dt><dd>At least two sources got the fact on their own, such as two witnesses, or both sides of a court case.</dd><dd class="n">217<small>claims</small></dd></div>
+          <div><dt><span class="mk mk--one">1 source</span></dt><dd>The claim all traces back to one place, no matter how many outlets repeated it.</dd><dd class="n">99<small>claims</small></dd></div>
           <div><dt><span class="mk mk--open">Not confirmed</span></dt><dd>The sources disagree, or none of them settles it.</dd><dd class="n">11<small>claims</small></dd></div>
         </dl>
         <p class="fine">All 327 claims in the 84 stories in the app on December 30, 2026.</p>
-        <p>A story only appears when more than half of its claims are confirmed. The weaker claims stay in and stay marked, instead of being quietly cut or reworded.</p>
+        <p>A story only appears in the app when more than half of its claims are confirmed. The claims with less support stay in the story and stay marked, instead of being cut or reworded.</p>
       </div>
     </section>
 
     <section class="case-sec">
-      <div><span class="st-num">03</span><h2>What AI does, and what I decide</h2></div>
+      <div><h2>What AI does, and what I decide</h2></div>
       <div class="case-sec-body">
-        <p>KiP is my idea and my design system. AI finds the articles, compares the sources and writes each story, and I decide how all of it is used:</p>
+        <p>KiP was my idea, and I created the design system. AI finds the articles, compares the sources, and writes each story, but I decide how all of it is used:</p>
         <ul class="case-list">
-          <li><b>What counts as confirmed.</b> Two outlets repeating the same press release, report or dataset count as one source.</li>
-          <li><b>What comes first.</b> Stories that affect the most people, or that people are talking about most. Being talked about never counts as proof.</li>
-          <li><b>Where it looks first.</b> A list of newsrooms I approved, leaving out any owned by billionaires.</li>
-          <li><b>What gets published.</b> A story stays a draft until I approve it. If its text, sources or photo change, it goes back to being a draft.</li>
+          <li><b>What counts as confirmed.</b> If two outlets repeat the same press release, report, or dataset, they only count as one source.</li>
+          <li><b>What comes first.</b> The app prioritizes the stories that affect the most people, or that people are talking about the most. That being said, how much a story is being talked about never counts as proof.</li>
+          <li><b>Where it looks first.</b> AI starts with a list of newsrooms that I approved, which leaves out any that are owned by billionaires.</li>
+          <li><b>What gets published.</b> A story stays a draft until I approve it, and if its text, sources, or photo change, it goes back to being a draft.</li>
         </ul>
         <p>AI looks for new stories three times a day, and a script checks every story against these rules before each update.</p>
       </div>
     </section>
 
     <section class="case-sec">
-      <div><span class="st-num">04</span><h2>Design decisions</h2></div>
+      <div><h2>Design decisions</h2></div>
       <div class="case-sec-body">
-        <p>The goal was to put the checking where people are already reading, and keep it simple enough to understand at a glance.</p>
+        <p>The goal was to show the user how a story was checked without adding to their cognitive load, so the marks and explanations are in the same place that they are already reading.</p>
       </div>
       <div class="case-wide">
         <div class="page-notes page-notes--decisions">
           <figure class="page-note">
             <div class="phones"><div class="phone"><img src="images/kip-marks.jpg?v=1230" loading="lazy" alt="Story text with the marks in place: one sentence highlighted blue for two or more sources, and another with a dotted underline for one source"></div></div>
             <figcaption>
-              <h3>Marks inside the sentence</h3>
-              <p>The marks sit on the words they describe instead of in a list at the end. Each one has its own line style as well as its own color, so telling them apart doesn&rsquo;t depend on color alone.</p>
+              <h3>Marks in the text itself</h3>
+              <p>The marks are directly on the sentences they describe, instead of in a list at the end, so the user doesn&rsquo;t have to go back and forth to match them up. Each mark has its own line style as well as its own color, so telling them apart doesn&rsquo;t depend on color alone.</p>
             </figcaption>
           </figure>
           <figure class="page-note">
             <div class="phones"><div class="phone"><img src="images/kip-one-source.jpg?v=1230" loading="lazy" alt="Source sheet for one claim, marked One source: this is the government&rsquo;s own count, every newsroom uses it, so it counts as one source"></div></div>
             <figcaption>
-              <h3>One fact, one source</h3>
-              <p>Tapping a claim explains its mark in plain words. Here, several outlets reported the number, but they all used the government&rsquo;s own count, so it counts as one source.</p>
+              <h3>An explanation for each mark</h3>
+              <p>Tapping on a claim explains its mark in plain words. In this example, several outlets reported the number, but they all used the government&rsquo;s own count, so it only counts as one source.</p>
             </figcaption>
           </figure>
           <figure class="page-note">
             <div class="phones"><div class="phone"><img src="images/kip-unknown.jpg?v=1230" loading="lazy" alt="How we know this: a list of claims with their marks, one of them not confirmed, above a section called What we still don&rsquo;t know"></div></div>
             <figcaption>
-              <h3>Saying what isn&rsquo;t known</h3>
-              <p>Each story has a page that lists every claim with its mark, then the questions nobody has answered yet.</p>
+              <h3>Showing what isn&rsquo;t known</h3>
+              <p>Each story has a page that breaks it down into a list of its claims, each with its mark, followed by the questions that nobody has answered yet.</p>
             </figcaption>
           </figure>
           <figure class="page-note">
             <div class="phones"><div class="phone"><img src="images/kip-leave-out.jpg?v=1230" loading="lazy" alt="Setup, step 3 of 3: Anything you&rsquo;d rather not see? Choices are sexual violence, police violence, racism, homophobia and transphobia, and death"></div></div>
             <figcaption>
-              <h3>Choosing what to skip</h3>
-              <p>News can be hard to read. During setup, readers can leave out stories about things like sexual violence or racism, and change their mind at any time.</p>
+              <h3>Letting the user skip topics</h3>
+              <p>Some news is hard to read, so the onboarding process lets the user leave out stories about topics such as sexual violence or racism. They can change their choices at any time.</p>
             </figcaption>
           </figure>
           <figure class="page-note">
             <div class="phones"><div class="phone"><img src="images/kip-act.jpg?v=1230" loading="lazy" alt="Take action: get emergency alerts for your county, find an open shelter, or sign up to help after disasters, each with how long it takes"></div></div>
             <figcaption>
-              <h3>From reading to doing</h3>
-              <p>Every story ends with something to do about it, such as signing up for emergency alerts or finding an open shelter, with how long it takes.</p>
+              <h3>Something to do after reading</h3>
+              <p>Every story includes ways to take action, such as signing up for emergency alerts or finding an open shelter, along with how long each one takes.</p>
             </figcaption>
           </figure>
           <figure class="page-note">
             <div class="phones"><div class="phone"><img src="images/kip-about.jpg?v=1230" loading="lazy" alt="About KiP: AI writes KiP, and a person approves it, with sections on who writes the stories and how a story is checked"></div></div>
             <figcaption>
-              <h3>Open about using AI</h3>
-              <p>Each story says that AI wrote it and when a person approved it. A page in the app explains how stories are checked and what can go wrong.</p>
+              <h3>Being open about AI</h3>
+              <p>Each story says that it was written by AI, and when a person approved it. There is also a page in the app that explains how the stories are checked, and what can go wrong.</p>
             </figcaption>
           </figure>
         </div>
@@ -190,13 +188,13 @@
     </section>
 
     <section class="case-sec">
-      <div><span class="st-num">05</span><h2>What&rsquo;s next</h2></div>
+      <div><h2>What&rsquo;s next</h2></div>
       <div class="case-sec-body">
-        <p>KiP is a working prototype, but I haven&rsquo;t tested it with readers yet, so I don&rsquo;t know if the marks make sense to someone seeing them for the first time.</p>
+        <p>KiP is a working prototype, but I have not tested it with readers yet, so I don&rsquo;t know if the marks make sense to someone who is seeing them for the first time.</p>
         <ul class="case-list">
-          <li><b>Test the marks.</b> Give three to five people a story, ask which claim is the least certain, and see whether they can tell.</li>
-          <li><b>Check what &ldquo;1 source&rdquo; means to people.</b> It should read as &ldquo;less certain,&rdquo; not &ldquo;wrong.&rdquo;</li>
-          <li><b>Redesign</b> from what I learn.</li>
+          <li><b>Test the marks with users.</b> I want to give three to five people a story, ask them which claim is the least certain, and see whether they can tell.</li>
+          <li><b>Find out what &ldquo;1 source&rdquo; means to people.</b> It should read as &ldquo;less certain&rdquo; instead of &ldquo;wrong.&rdquo;</li>
+          <li><b>Redesign the app</b> based on what the testing shows.</li>
         </ul>
       </div>
     </section>
